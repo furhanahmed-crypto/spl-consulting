@@ -4,8 +4,9 @@ import { useRef } from "react"
 
 import { useEditorialMotion } from "../use-editorial-motion"
 import { ORACLE_ICONS } from "@/components/shared/content-icons"
-import { MediaPlaceholder } from "@/components/shared/MediaPlaceholder"
+import { MediaImage } from "@/components/shared/MediaImage"
 import { ORACLE_SOLUTIONS } from "@/constants/brandContent"
+import { ORACLE_PHOTOS } from "@/constants/photos"
 import { SECTION_COPY } from "@/constants/sectionCopy"
 
 const copy = SECTION_COPY.oracle
@@ -35,7 +36,7 @@ export function OracleBento() {
             <article key={solution.title} data-fade={index * 0.08} className="group flex flex-col gap-5 rounded-[2rem] border border-border/70 bg-card/40 p-3">
               <div data-curtain className="overflow-hidden rounded-[1.5rem] border border-border">
                 <div data-curtain-zoom>
-                  <MediaPlaceholder label="Oracle image" hint={solution.title} icon={Icon} labelPosition="corner" bordered={false} className="aspect-[16/10]" />
+                  <MediaImage photo={ORACLE_PHOTOS[index]} bordered={false} sizes="(min-width: 1024px) 25vw, 100vw" className="aspect-[16/10]" />
                 </div>
               </div>
               <div className="space-y-2 px-4 pb-4">

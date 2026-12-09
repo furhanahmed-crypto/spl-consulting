@@ -5,8 +5,9 @@ import { useRef } from "react"
 
 import { SectionLabel } from "../section-label"
 import { INDUSTRY_ICONS } from "@/components/shared/content-icons"
-import { MediaPlaceholder } from "@/components/shared/MediaPlaceholder"
+import { MediaImage } from "@/components/shared/MediaImage"
 import { INDUSTRIES } from "@/constants/brandContent"
+import { INDUSTRY_PHOTOS } from "@/constants/photos"
 import { SECTION_COPY } from "@/constants/sectionCopy"
 import { useSectionMotion } from "@/hooks/useSectionMotion"
 
@@ -33,8 +34,8 @@ export function IndustriesMatrix() {
             return (
               <li key={industry.title} data-reveal={(index % 4) * 0.06} className="group relative flex aspect-square flex-col justify-between overflow-hidden border-r border-b border-border/70 p-5 sm:p-7">
                 <div aria-hidden className="absolute inset-0 -z-10 translate-y-full transition-transform duration-700 ease-[cubic-bezier(0.65,0,0.35,1)] group-hover:translate-y-0">
-                  <MediaPlaceholder label="Industry image" hint={industry.title} labelPosition="corner" bordered={false} className="size-full" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-transparent" />
+                  <MediaImage photo={INDUSTRY_PHOTOS[index]} bordered={false} sizes="(min-width: 1024px) 25vw, 50vw" className="size-full" />
+                  <div className="absolute inset-x-0 bottom-0 h-[55%] bg-gradient-to-t from-background/95 via-background/60 to-transparent" />
                 </div>
                 <div className="flex items-start justify-between">
                   <span className="font-mono text-xs text-muted-foreground">IND-{String(index + 1).padStart(2, "0")}</span>

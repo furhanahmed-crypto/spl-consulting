@@ -3,16 +3,17 @@
 import { useRef } from "react"
 
 import { ORACLE_ICONS } from "@/components/shared/content-icons"
-import { MediaPlaceholder } from "@/components/shared/MediaPlaceholder"
+import { MediaImage } from "@/components/shared/MediaImage"
 import { SectionHeading } from "../section-heading"
 import { SpotlightList } from "../spotlight-list"
 import { ORACLE_SOLUTIONS } from "@/constants/brandContent"
+import { ORACLE_PHOTOS, ORACLE_STORY_PHOTO } from "@/constants/photos"
 import { SECTION_COPY } from "@/constants/sectionCopy"
 import { useSectionMotion } from "@/hooks/useSectionMotion"
 
 const copy = SECTION_COPY.oracle
 
-/** Sticky story column with layered parallax image slots beside Oracle solution cards. */
+/** Sticky story column with layered parallax photos beside Oracle solution cards. */
 export function OracleSection() {
   const rootRef = useRef<HTMLElement>(null)
   useSectionMotion(rootRef)
@@ -24,10 +25,10 @@ export function OracleSection() {
           <SectionHeading index="02" eyebrow={copy.eyebrow} title={copy.title} lede={copy.lede} />
           <div data-reveal="0.2" className="relative h-64 sm:h-72">
             <div data-speed="0.4" className="absolute inset-y-0 left-0 w-[78%]">
-              <MediaPlaceholder label="Oracle image" hint="Consultant with an Oracle Cloud dashboard" className="size-full rounded-[1.5rem]" />
+              <MediaImage photo={ORACLE_STORY_PHOTO} sizes="(min-width: 1024px) 30vw, 70vw" className="size-full rounded-[1.5rem]" />
             </div>
             <div data-speed="-0.6" className="s1-glass absolute right-0 bottom-[-12%] w-[46%] rounded-[1.25rem] p-1.5">
-              <MediaPlaceholder label="Detail" hint="Quote-to-cash workflow" className="aspect-[4/3] rounded-[1rem]" />
+              <MediaImage photo={ORACLE_PHOTOS[2]} sizes="(min-width: 1024px) 15vw, 35vw" className="aspect-[4/3] rounded-[1rem]" />
             </div>
           </div>
         </div>

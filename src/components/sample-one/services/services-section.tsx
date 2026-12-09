@@ -4,7 +4,7 @@ import { useRef } from "react"
 
 import { ServiceCard } from "./service-card"
 import { useHorizontalScroll } from "./use-horizontal-scroll"
-import { SERVICE_ICONS } from "@/components/shared/content-icons"
+import { SERVICE_PHOTOS } from "@/constants/photos"
 import { SectionHeading } from "../section-heading"
 import { SERVICES } from "@/constants/brandContent"
 import { SECTION_COPY } from "@/constants/sectionCopy"
@@ -46,7 +46,7 @@ export function ServicesSection() {
             total={SERVICES.length}
             title={service.title}
             summary={service.summary}
-            icon={SERVICE_ICONS[index]}
+            photo={SERVICE_PHOTOS[index]}
           />
         ))}
       </ul>

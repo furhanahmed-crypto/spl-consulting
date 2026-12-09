@@ -5,8 +5,9 @@ import { type CSSProperties, useRef } from "react"
 
 import { useBeamPaths } from "./use-beam-paths"
 import { SERVICE_ICONS } from "@/components/shared/content-icons"
-import { MediaPlaceholder } from "@/components/shared/MediaPlaceholder"
+import { MediaImage } from "@/components/shared/MediaImage"
 import { SERVICES } from "@/constants/brandContent"
+import { HERO_PHOTOS } from "@/constants/photos"
 import { BRAND } from "../../../../brand_manifest"
 
 /** Service order index → which side of the hero visual it plugs into. */
@@ -68,7 +69,7 @@ export function IntegrationMap() {
             <span className="size-1.5 rounded-full bg-primary motion-safe:animate-pulse" /> live
           </span>
         </div>
-        <MediaPlaceholder label="Hero image" hint="Consultants at work, 16:10" speed={0.2} bordered={false} className="aspect-[16/10]" />
+        <MediaImage photo={HERO_PHOTOS.team} speed={0.2} bordered={false} priority sizes="(min-width: 1024px) 45vw, 100vw" className="aspect-[16/10]" />
         <span className="absolute top-14 left-1/2 grid size-14 -translate-x-1/2 place-items-center rounded-xl border border-border bg-background shadow-lg">
           <Image src={BRAND.logo.mark} alt="" width={64} height={64} className="size-8" />
         </span>

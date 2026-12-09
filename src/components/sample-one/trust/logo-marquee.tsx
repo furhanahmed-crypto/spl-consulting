@@ -1,4 +1,4 @@
-import { LogoPlaceholder } from "@/components/shared/LogoPlaceholder"
+import { LogoImage } from "@/components/shared/LogoImage"
 
 import { CLIENTS } from "@/constants/brandContent"
 import { cn } from "@/lib/utils"
@@ -14,7 +14,7 @@ export function LogoMarquee() {
           const isCopy = index >= CLIENTS.length
           return (
             <li key={`${client.name}-${index}`} aria-hidden={isCopy} className={cn(isCopy && "motion-reduce:hidden")}>
-              <LogoPlaceholder name={client.name} className="h-16 w-44 sm:h-20 sm:w-52" />
+              <LogoImage name={client.name} src={client.logo} className="h-16 sm:h-20" />
             </li>
           )
         })}

@@ -5,9 +5,10 @@ import { type CSSProperties, useRef } from "react"
 import { useAutoAdvance } from "./use-auto-advance"
 import { SectionLabel } from "../section-label"
 import { SERVICE_ICONS } from "@/components/shared/content-icons"
-import { MediaPlaceholder } from "@/components/shared/MediaPlaceholder"
+import { MediaImage } from "@/components/shared/MediaImage"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
 import { SERVICES } from "@/constants/brandContent"
+import { SERVICE_PHOTOS } from "@/constants/photos"
 import { SECTION_COPY } from "@/constants/sectionCopy"
 import { useSectionMotion } from "@/hooks/useSectionMotion"
 
@@ -61,7 +62,7 @@ export function ServicesTabs() {
 
           {SERVICES.map((service, serviceIndex) => (
             <TabsContent key={service.title} value={String(serviceIndex)} className="grid gap-6 p-2 motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-right-4 motion-safe:duration-500 lg:grid-cols-[1fr_16rem]">
-              <MediaPlaceholder label="Service image" hint={service.title} icon={SERVICE_ICONS[serviceIndex]} className="aspect-[16/10] rounded-lg lg:aspect-auto lg:min-h-[24rem]" />
+              <MediaImage photo={SERVICE_PHOTOS[serviceIndex]} sizes="(min-width: 1024px) 50vw, 100vw" className="aspect-[16/10] rounded-lg lg:aspect-auto lg:min-h-[24rem]" />
               <div className="flex flex-col justify-end gap-4 p-2">
                 <p className="font-mono text-xs text-primary">{String(serviceIndex + 1).padStart(2, "0")} / {String(SERVICES.length).padStart(2, "0")}</p>
                 <h3 className="text-3xl leading-tight">{service.title}</h3>

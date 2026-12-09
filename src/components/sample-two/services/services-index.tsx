@@ -6,7 +6,7 @@ import { useEffect, useRef, useState } from "react"
 import { CursorPreview } from "./cursor-preview"
 import { SectionHead } from "../section-head"
 import { useEditorialMotion } from "../use-editorial-motion"
-import { SERVICE_ICONS } from "@/components/shared/content-icons"
+import { SERVICE_PHOTOS } from "@/constants/photos"
 import { SERVICES } from "@/constants/brandContent"
 import { SECTION_COPY } from "@/constants/sectionCopy"
 import { gsap } from "@/lib/motion"
@@ -36,15 +36,13 @@ export function ServicesIndex() {
     return () => list.removeEventListener("pointermove", onMove)
   }, [])
 
-  const current = SERVICES[active ?? 0]
-
   return (
     <section ref={rootRef} id="services" className="py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-6">
         <SectionHead index="01" eyebrow={copy.eyebrow} title={copy.title} lede={copy.lede} />
 
         <div ref={listRef} className="relative mt-14" onPointerLeave={() => setActive(null)}>
-          <CursorPreview previewRef={previewRef} title={current.title} icon={SERVICE_ICONS[active ?? 0]} visible={active !== null} />
+          <CursorPreview previewRef={previewRef} photo={SERVICE_PHOTOS[active ?? 0]} visible={active !== null} />
           <ol className="border-t border-border/70">
             {SERVICES.map((service, index) => (
               <li

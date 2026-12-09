@@ -4,10 +4,11 @@ import { useRef } from "react"
 
 import { INDUSTRY_ICONS } from "@/components/shared/content-icons"
 import { ParallaxBackdrop } from "../parallax-backdrop"
-import { IndustryPlaceholder } from "../placeholders/IndustryPlaceholder"
+import { MediaImage } from "@/components/shared/MediaImage"
 import { SectionHeading } from "../section-heading"
 import { SpotlightList } from "../spotlight-list"
 import { INDUSTRIES } from "@/constants/brandContent"
+import { INDUSTRY_PHOTOS } from "@/constants/photos"
 import { SECTION_COPY } from "@/constants/sectionCopy"
 import { useSectionMotion } from "@/hooks/useSectionMotion"
 
@@ -35,7 +36,9 @@ export function IndustriesSection() {
               className="s1-spot-card group relative flex min-h-60 flex-col justify-end gap-4 overflow-hidden rounded-[1.5rem] border border-border/70 p-5 transition-colors hover:border-primary/40 sm:min-h-72"
             >
               <div className="absolute inset-0 -z-20 transition-transform duration-700 group-hover:scale-105">
-                <IndustryPlaceholder industry={industry.title} className="size-full" />
+                <MediaImage photo={INDUSTRY_PHOTOS[index]} bordered={false} speed={0.25} sizes="(min-width: 1024px) 25vw, 50vw" className="size-full">
+                  <div aria-hidden className="absolute inset-x-0 bottom-0 h-[55%] bg-gradient-to-t from-background/95 via-background/60 to-transparent" />
+                </MediaImage>
               </div>
               <span className="grid size-12 place-items-center rounded-xl border border-foreground/10 bg-background/40 text-primary backdrop-blur transition-transform duration-500 group-hover:-translate-y-1">
                 <Icon className="size-5" strokeWidth={1.5} />

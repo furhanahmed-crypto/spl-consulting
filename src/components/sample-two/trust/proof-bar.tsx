@@ -3,13 +3,13 @@
 import { useRef } from "react"
 
 import { useEditorialMotion } from "../use-editorial-motion"
-import { LogoPlaceholder } from "@/components/shared/LogoPlaceholder"
+import { LogoImage } from "@/components/shared/LogoImage"
 import { CLIENTS, STATS } from "@/constants/brandContent"
 import { SECTION_COPY } from "@/constants/sectionCopy"
 
 const copy = SECTION_COPY.trust
 
-/** Ruled stats ledger and a grid of client logo slots. */
+/** Ruled stats ledger and a grid of client logos. */
 export function ProofBar() {
   const rootRef = useRef<HTMLElement>(null)
   useEditorialMotion(rootRef)
@@ -45,7 +45,7 @@ export function ProofBar() {
         <ul className="mt-10 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-border/70 bg-border/70 sm:grid-cols-4 lg:grid-cols-7">
           {CLIENTS.map((client) => (
             <li key={client.name} className="grid place-items-center bg-background p-6">
-              <LogoPlaceholder name={client.name} className="h-12 w-full border-0 bg-transparent" />
+              <LogoImage name={client.name} src={client.logo} className="h-14" />
             </li>
           ))}
         </ul>

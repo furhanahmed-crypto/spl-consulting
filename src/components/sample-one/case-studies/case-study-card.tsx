@@ -1,6 +1,7 @@
 import type { CSSProperties } from "react"
 
-import { CaseStudyPlaceholder } from "../placeholders/CaseStudyPlaceholder"
+import { MediaImage } from "@/components/shared/MediaImage"
+import { CASE_STUDY_PHOTOS } from "@/constants/photos"
 import { cn } from "@/lib/utils"
 
 type CaseStudyCardProps = {
@@ -45,7 +46,7 @@ export function CaseStudyCard({ index, title, summary, tags }: CaseStudyCardProp
           </p>
         </div>
 
-        <CaseStudyPlaceholder sector={tags[1]} className="min-h-60 rounded-[1.5rem] md:min-h-[26rem]" />
+        <MediaImage photo={CASE_STUDY_PHOTOS[index]} sizes="(min-width: 768px) 40vw, 100vw" className="min-h-60 rounded-[1.5rem] md:min-h-[26rem]" />
 
         <div data-case-shade aria-hidden className="pointer-events-none absolute inset-0 bg-background opacity-0" />
       </article>

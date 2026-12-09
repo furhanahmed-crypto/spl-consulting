@@ -1,18 +1,17 @@
-import type { LucideIcon } from "lucide-react"
 import type { RefObject } from "react"
 
-import { MediaPlaceholder } from "@/components/shared/MediaPlaceholder"
+import { MediaImage } from "@/components/shared/MediaImage"
+import type { Photo } from "@/constants/photos"
 import { cn } from "@/lib/utils"
 
 type CursorPreviewProps = {
   previewRef: RefObject<HTMLDivElement | null>
-  title: string
-  icon: LucideIcon
+  photo: Photo
   visible: boolean
 }
 
-/** Floating image slot that trails the pointer over the services index (desktop only). */
-export function CursorPreview({ previewRef, title, icon, visible }: CursorPreviewProps) {
+/** Floating photo that trails the pointer over the services index (desktop only). */
+export function CursorPreview({ previewRef, photo, visible }: CursorPreviewProps) {
   return (
     <div
       ref={previewRef}
@@ -25,7 +24,7 @@ export function CursorPreview({ previewRef, title, icon, visible }: CursorPrevie
           visible ? "scale-100 rotate-0 opacity-100" : "scale-50 -rotate-6 opacity-0",
         )}
       >
-        <MediaPlaceholder key={title} label="Service image" hint={title} icon={icon} bordered={false} className="aspect-[4/3]" />
+        <MediaImage key={photo.src} photo={photo} bordered={false} sizes="288px" className="aspect-[4/3]" />
       </div>
     </div>
   )

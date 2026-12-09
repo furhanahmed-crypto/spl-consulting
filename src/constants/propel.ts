@@ -1,6 +1,6 @@
 /**
  * PROPEL implementation framework, from splcg.com (Dec 2026).
- * Eight phases, each with the steps SPL lists. Icons live in /images/propel.
+ * Eight phases, each with the steps SPL lists.
  */
 export const PROPEL_PHASES = [
   {
@@ -57,5 +57,3 @@ export const PROPEL_PHASES = [
     ],
   },
 ] as const
-
-export const propelIcon = (slug: string): string => `/images/propel/${slug}.png`

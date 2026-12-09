@@ -4,9 +4,9 @@ import { useRef } from "react"
 
 import { CapabilityTicker } from "./capability-ticker"
 import { HeroCopy } from "./hero-copy"
+import { HeroPhoto } from "./hero-photo"
 import { useHeroMotion } from "./use-hero-motion"
 import { Horizon } from "../horizon"
-import { HeroPlaceholder } from "../placeholders/HeroPlaceholder"
 import { Stars } from "../stars"
 import { useSectionMotion } from "@/hooks/useSectionMotion"
 
@@ -34,7 +34,7 @@ export function HeroSection() {
       <div className="relative mt-16 sm:mt-20">
         <Horizon className="top-0" />
         <div data-hero-media className="relative mx-auto max-w-6xl px-6 pt-14 pb-24 sm:pt-20">
-          <HeroPlaceholder />
+          <HeroPhoto />
         </div>
       </div>
     </section>

@@ -23,7 +23,7 @@ Radius base: `0.6rem`. Shadows and tracking follow CSS variables in `globals.css
 
 ## Sample One tone
 
-Restrained and premium: thin hairline borders, a soft white light from the top, faint grid and stars, a white-rimmed horizon arc and giant faded watermark text. All light, glow and shadow effects use white (`--foreground`). Brand colours come from the logo: orange `--primary` (#f7ab1d) for primary actions, eyebrows, icons and numbering; red `--brand-red` (#ff1e22) mostly inside orange-to-red gradients (accent bars, dividers, the PROPEL wordmark fill) and as tiny dots or separators. Never solid red on chips, numbers or symbols: it reads as an alert. Every section shows roughly 10–15% brand colour through numbering, the first chip, accent bars and divider lines beside text. No coloured glows, 3D toy shapes or gradient text. The footer slogan uses `.s1-flow-text`: a foreground / muted-foreground band flowing left to right. Images are placeholders (`src/components/sample-one/placeholders/`) until final photography exists.
+Restrained and premium: thin hairline borders, a soft white light from the top, faint grid and stars, a white-rimmed horizon arc and giant faded watermark text. All light, glow and shadow effects use white (`--foreground`). Brand colours come from the logo: orange `--primary` (#f7ab1d) for primary actions, eyebrows, icons and numbering; red `--brand-red` (#ff1e22) mostly inside orange-to-red gradients (accent bars, dividers, the PROPEL wordmark fill) and as tiny dots or separators. Never solid red on chips, numbers or symbols: it reads as an alert. Every section shows roughly 10–15% brand colour through numbering, the first chip, accent bars and divider lines beside text. No coloured glows, 3D toy shapes or gradient text. The footer slogan uses `.s1-flow-text`: a foreground / muted-foreground band flowing left to right. Images are real stock photos shown untinted; only a bottom fade sits under captions.
 
 ## Sample Two tone (editorial)
 
@@ -52,7 +52,7 @@ Fonts load in `src/lib/fonts.ts` under the `--font-young-serif` variable; `FontS
 
 ## Images and logos
 
-Every image slot is a `MediaPlaceholder` with a visible `border-border` frame; background slots behind content pass `bordered={false}`. Client logos use `LogoPlaceholder` until approved artwork exists.
+Every image slot is a `MediaImage` (next/image, `object-cover`, optional parallax `speed`; untinted by default) with a `border-border` frame; backgrounds behind content pass `bordered={false}`. Client logos use `LogoImage` with SPL's artwork. Photos are Unsplash stock (see `src/constants/photos.ts`); replace with SPL photography when available.
 
 ## Typography
 

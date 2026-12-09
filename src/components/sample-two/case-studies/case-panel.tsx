@@ -1,4 +1,5 @@
-import { MediaPlaceholder } from "@/components/shared/MediaPlaceholder"
+import { MediaImage } from "@/components/shared/MediaImage"
+import { CASE_STUDY_PHOTOS } from "@/constants/photos"
 import { cn } from "@/lib/utils"
 
 type CasePanelProps = {
@@ -33,8 +34,8 @@ export function CasePanel({ index, title, summary, tags, isActive, onActivate }:
       </button>
 
       <div className="absolute inset-0 -z-10">
-        <MediaPlaceholder label="Case study image" hint={tags[1]} labelPosition={isActive ? "corner" : "none"} bordered={false} className="size-full" />
-        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/70 to-background/10" />
+        <MediaImage photo={CASE_STUDY_PHOTOS[index]} bordered={false} sizes="(min-width: 1024px) 60vw, 100vw" className="size-full" />
+        <div className="absolute inset-x-0 bottom-0 h-3/5 bg-gradient-to-t from-background via-background/70 to-transparent" />
       </div>
 
       <span className={cn("absolute top-6 left-6 font-heading text-4xl text-primary transition-opacity duration-500")}>{number}</span>

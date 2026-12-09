@@ -7,8 +7,9 @@ import { HeroHeadline } from "./hero-headline"
 import { HeroMeta } from "./hero-meta"
 import { Magnetic } from "../magnetic"
 import { useEditorialMotion } from "../use-editorial-motion"
-import { MediaPlaceholder } from "@/components/shared/MediaPlaceholder"
+import { MediaImage } from "@/components/shared/MediaImage"
 import { STATS } from "@/constants/brandContent"
+import { HERO_PHOTOS } from "@/constants/photos"
 import { SECTION_COPY } from "@/constants/sectionCopy"
 import { useSectionMotion } from "@/hooks/useSectionMotion"
 
@@ -59,7 +60,7 @@ export function HeroSection() {
 
         <div data-curtain className="relative mt-14 overflow-hidden rounded-[2rem] border border-border">
           <div data-curtain-zoom>
-            <MediaPlaceholder label="Hero image" hint="Wide editorial photo: SPL team in a client workshop" speed={0.25} bordered={false} className="aspect-[4/3] sm:aspect-[21/9]" />
+            <MediaImage photo={HERO_PHOTOS.boardroom} speed={0.25} bordered={false} priority sizes="(min-width: 1280px) 1200px, 100vw" position="center 35%" className="aspect-[4/3] sm:aspect-[21/9]" />
           </div>
           <p className="absolute bottom-5 left-5 rounded-full bg-background/80 px-4 py-2 font-mono text-[0.65rem] tracking-[0.2em] uppercase backdrop-blur">
             {copy.eyebrow}

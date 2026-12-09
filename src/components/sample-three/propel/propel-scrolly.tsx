@@ -4,8 +4,8 @@ import { useRef } from "react"
 
 import { useActiveStep } from "./use-active-step"
 import { SectionLabel } from "../section-label"
-import { PHASE_ICONS } from "@/components/shared/content-icons"
-import { MediaPlaceholder } from "@/components/shared/MediaPlaceholder"
+import { MediaImage } from "@/components/shared/MediaImage"
+import { PROPEL_PHOTOS } from "@/constants/photos"
 import { PROPEL_PHASES } from "@/constants/propel"
 import { SECTION_COPY } from "@/constants/sectionCopy"
 import { useSectionMotion } from "@/hooks/useSectionMotion"
@@ -20,7 +20,6 @@ export function PropelScrolly() {
   const listRef = useRef<HTMLOListElement>(null)
   const active = useActiveStep(listRef)
   useSectionMotion(rootRef)
-  const ActiveIcon = PHASE_ICONS[active]
 
   return (
     <section ref={rootRef} id="propel" className="py-20 sm:py-28">
@@ -34,7 +33,7 @@ export function PropelScrolly() {
                 <span>phase.{pad(active + 1)}</span>
                 <span>{pad(PROPEL_PHASES.length)} total</span>
               </div>
-              <MediaPlaceholder label="Phase image" hint={PROPEL_PHASES[active].title} icon={ActiveIcon} className="aspect-[16/9] rounded-lg" />
+              <MediaImage key={active} photo={PROPEL_PHOTOS[active]} sizes="(min-width: 1024px) 40vw, 100vw" className="aspect-[16/9] rounded-lg motion-safe:animate-in motion-safe:fade-in motion-safe:duration-500" />
               <p key={active} className="font-heading text-4xl leading-tight motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-3 motion-safe:duration-500">
                 {PROPEL_PHASES[active].title}
               </p>

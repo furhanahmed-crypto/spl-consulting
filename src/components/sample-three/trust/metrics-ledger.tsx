@@ -3,7 +3,7 @@
 import { useRef } from "react"
 
 import { MetricCell } from "./metric-cell"
-import { LogoPlaceholder } from "@/components/shared/LogoPlaceholder"
+import { LogoImage } from "@/components/shared/LogoImage"
 import { CLIENTS, STATS } from "@/constants/brandContent"
 import { SECTION_COPY } from "@/constants/sectionCopy"
 import { useSectionMotion } from "@/hooks/useSectionMotion"
@@ -34,7 +34,7 @@ export function MetricsLedger() {
         <ul data-reveal="0.18" className="grid grid-cols-2 border-x border-b border-border/70 sm:grid-cols-4 lg:grid-cols-7">
           {CLIENTS.map((client) => (
             <li key={client.name} className="grid place-items-center border-border/70 p-5 not-last:border-r">
-              <LogoPlaceholder name={client.name} className="h-10 w-full border-0 bg-transparent" />
+              <LogoImage name={client.name} src={client.logo} className="h-12" />
             </li>
           ))}
         </ul>

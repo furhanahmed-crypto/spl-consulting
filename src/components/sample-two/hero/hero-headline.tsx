@@ -1,6 +1,7 @@
 import type { ReactNode } from "react"
 
-import { MediaPlaceholder } from "@/components/shared/MediaPlaceholder"
+import { MediaImage } from "@/components/shared/MediaImage"
+import { HERO_PHOTOS } from "@/constants/photos"
 import { BRAND } from "../../../../brand_manifest"
 
 /** Masked row: its child rises into view (see useEditorialMotion). */
@@ -14,7 +15,7 @@ function Line({ children }: { children: ReactNode }) {
   )
 }
 
-/** Three-row editorial headline with an inline image capsule between words. */
+/** Three-row editorial headline with an inline photo capsule between words. */
 export function HeroHeadline() {
   return (
     <h1 data-lines className="mt-10 text-[clamp(2.9rem,7.6vw,7.5rem)] leading-[0.95] tracking-[-0.03em]">
@@ -27,7 +28,7 @@ export function HeroHeadline() {
             data-capsule
             className="mx-[0.18em] inline-block h-[0.74em] w-[1.9em] translate-y-[0.04em] overflow-hidden rounded-full border border-border align-baseline"
           >
-            <MediaPlaceholder label="Hero inline image" labelPosition="none" bordered={false} className="size-full" />
+            <MediaImage photo={HERO_PHOTOS.stickyNotes} bordered={false} scrim="none" priority sizes="400px" className="size-full" />
           </span>
           with
         </Line>

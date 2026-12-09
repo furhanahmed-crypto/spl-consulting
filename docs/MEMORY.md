@@ -22,7 +22,7 @@ Long-term decisions and lessons. Update when something important changes.
 | 2026-12-09 | Sample One motion uses GSAP + Lenis (already in deps); no three.js | Keeps dependencies minimal |
 | 2026-12-09 | Global header moved from `layout.tsx` into hub `page.tsx`; Sample One renders its own glass header | Sample routes need a different header |
 | 2026-12-09 | Sample copy comes from splcg.com: PROPEL is 8 phases with steps (`src/constants/propel.ts`); section intros in `sectionCopy.ts` | User request: content derived from the live site. Letter meanings of PROPEL are not published |
-| 2026-12-09 | No photos or site icon images in Sample One: reusable placeholders (`placeholders/`) and lucide line icons; logos and badges stay | Client request: placeholders show intended imagery and parallax until final art |
+| 2026-12-09 | (Superseded by real photos) No photos or site icon images in Sample One: reusable placeholders (`placeholders/`) and lucide line icons; logos and badges stay | Client request: placeholders show intended imagery and parallax until final art |
 | 2026-12-09 | Visual tone is restrained (Aceternity-style reference): hairlines, low-alpha top light, stars, lit horizon arc, watermark text. No orange glows, 3D models or gradient text | Client found glows and the 3D hero childish |
 | 2026-12-09 | Light/shadow effects are white (`--foreground`); orange only for actions, eyebrows and icons | Client: white shine reads premium |
 | 2026-12-09 | Icons stay static (hairline tile + orange line icon; solid orange CTA tile). A wavy liquid fill was tried and rejected | Client feedback |
@@ -34,10 +34,15 @@ Long-term decisions and lessons. Update when something important changes.
 | 2026-12-09 | Assistant is UI only: local state, fixed sample reply streamed per character, no network calls. Built on shadcn Popover (added `PopoverClose` export) | Client wants the experience shown before any integration |
 | 2026-12-09 | Heading fonts differ per sample (One Ovo, Two Young Serif, Three Geist), swapped by scoping `--font-young-serif` | Stronger contrast between the three directions |
 | 2026-12-09 | Theme share links use `?mode=`; a static inline script seeds next-themes' stored theme before paint. Hub cards are plain `<a>` so the script runs | Client shares dark and light links; soft navigation skipped the script |
-| 2026-12-09 | Client logos shown as placeholders for now | Client request until logo usage is approved |
+| 2026-12-09 | (Superseded) Client logos shown as placeholders for now | Client later approved: real logos now used |
 | 2026-12-09 | Pieces used by every sample live in `src/components/shared/`; everything else stays per sample | RULES: share only what is really shared |
 | 2026-12-09 | The RPM meter was a creativity reference only. Ending is a "horizon rise" that completes the hero's dawn horizon | Client request; ties opening and closing together |
 | 2026-12-09 | Case studies show no metrics; only splcg.com summaries | No outcomes are published; none invented |
+
+| 2026-12-09 | Placeholders replaced by Unsplash stock photos (free commercial licence) chosen for dark, orange-toned fit; paths and alt text in `src/constants/photos.ts`, arrays follow the order of SERVICES / ORACLE_SOLUTIONS / INDUSTRIES / CASE_STUDIES / PROPEL_PHASES | Client: real images everywhere, matching theme |
+| 2026-12-09 | 2026-12-10 | Photo rule: every image shows software, data, cloud, enterprise systems or teams at work, never literal sector imagery (cows, supplements, brakes were removed). Industry cards show technology in that sector; case studies show inventory, order and integration software | Client: SPL is an IT company; off-topic photos looked wrong |
+| Superseded SPL site illustrations (service cards, industry/Oracle/PROPEL icons, old case images) deleted from `public/images` | Unused after the photo swap |
+| 2026-12-09 | Client logos are SPL's own artwork (white tiles) shown as-is; names corrected: ACI Worldwide, Advance Auto Parts, NOV, USG Water Solutions | Names read from the logo artwork |
 
 ## Lessons
 

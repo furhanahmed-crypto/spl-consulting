@@ -4,8 +4,9 @@ import { ArrowLeft, ArrowRight } from "lucide-react"
 import { useRef, useState } from "react"
 
 import { SectionLabel } from "../section-label"
-import { MediaPlaceholder } from "@/components/shared/MediaPlaceholder"
+import { MediaImage } from "@/components/shared/MediaImage"
 import { CASE_STUDIES } from "@/constants/caseStudies"
+import { CASE_STUDY_PHOTOS } from "@/constants/photos"
 import { SECTION_COPY } from "@/constants/sectionCopy"
 import { useSectionMotion } from "@/hooks/useSectionMotion"
 import { cn } from "@/lib/utils"
@@ -45,7 +46,7 @@ export function CaseCarousel() {
         <ul ref={trackRef} onScroll={onScroll} className="mt-12 flex snap-x snap-mandatory gap-5 overflow-x-auto overflow-y-hidden overscroll-x-contain [scrollbar-width:none]">
           {CASE_STUDIES.map((study, index) => (
             <li key={study.title} className={cn("w-[88%] shrink-0 snap-start rounded-xl border p-2 transition-colors duration-500 md:w-[62%] lg:w-[48%]", index === current ? "border-primary/40" : "border-border/70")}>
-              <MediaPlaceholder label="Case study image" hint={study.tags[1]} labelPosition="corner" className="aspect-[16/9] rounded-lg" />
+              <MediaImage photo={CASE_STUDY_PHOTOS[index]} sizes="(min-width: 1024px) 48vw, 88vw" className="aspect-[16/9] rounded-lg" />
               <div className="space-y-3 p-5">
                 <p className="font-mono text-xs text-muted-foreground">
                   <span className="text-primary">case.{pad(index + 1)}</span> · {study.tags.join(" · ")}

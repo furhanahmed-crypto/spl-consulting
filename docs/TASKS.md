@@ -40,12 +40,13 @@ Tracked against `PRD.md`, `ARCHITECTURE.md` and `DESIGN.md`.
 | Visible `border-border` on all image placeholders (not backgrounds); client logos replaced by `LogoPlaceholder` | `MediaPlaceholder.tsx`, `LogoPlaceholder.tsx` |
 | Hub card 01 links to Sample One with preview captured from the production build (recaptured after the restyle) | `public/samples/sample-one-preview.png`, `src/app/page.tsx` |
 | Heading token fixed to Young Serif | `--font-heading` in `globals.css` |
+| All image placeholders replaced by real photos (Unsplash, dark/orange-toned) and real client logos; hub previews recaptured | `public/images/{hero,services,oracle,industries,case-studies,propel}`, `src/constants/photos.ts`, `MediaImage`, `LogoImage` |
 
 ## Pending
 
 | Task | Linked | Status |
 |---|---|---|
-| Replace Sample One placeholders with final photography | DESIGN | Pending |
+| Swap stock photography for SPL's own photography when available | DESIGN, `photos.ts` | Pending |
 | Confirm PROPEL letter meanings with SPL (not published on splcg.com) | brand content | Pending |
 | Add typecheck script / CI if needed | README | Pending |
 | Connect the assistant to a real AI backend (needs API, auth, rate limiting per SECURITY.md) | PRD R8 | Pending |

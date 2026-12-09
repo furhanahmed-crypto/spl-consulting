@@ -46,9 +46,9 @@ export function HeroCopy() {
         ))}
       </h1>
 
-      <div className="mt-10 grid gap-8 lg:grid-cols-[minmax(0,32rem)_auto] lg:items-end lg:justify-between">
+      <div className="mt-10 grid gap-8 lg:grid-cols-[minmax(0,46rem)_auto] lg:items-end lg:justify-between">
         <div data-intro className="min-w-0 space-y-6">
-          <p className="text-base leading-relaxed text-pretty text-muted-foreground sm:text-lg">{copy.lede}</p>
+          <p className="max-w-lg text-base leading-relaxed text-pretty text-muted-foreground sm:text-lg">{copy.lede}</p>
           <TrustedBadge />
         </div>
         <div data-intro className="flex flex-wrap items-center gap-x-6 gap-y-3">

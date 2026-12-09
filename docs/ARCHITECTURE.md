@@ -31,7 +31,8 @@ src/lib/themeMode.ts           # ?mode=light|dark pre-paint script, URL sync, li
 src/constants/samples.ts       # hub sample list and preview paths
 src/components/hub/            # hub sample card
 src/constants/assistant.ts     # assistant copy, sample reply, timings
-src/components/shared/         # MediaPlaceholder, SmoothScroll, MobileNav, content icons (used by all samples)
+src/constants/photos.ts        # stock photo paths + alt text per section
+src/components/shared/         # MediaImage, LogoImage, SmoothScroll, MobileNav, content icons (used by all samples)
 src/components/sample-two/     # Sample Two sections (editorial)
 src/components/sample-three/   # Sample Three sections (systems)
 src/constants/offices.ts       # offices with time zones, social links
