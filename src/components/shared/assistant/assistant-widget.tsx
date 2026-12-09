@@ -20,7 +20,7 @@ export function AssistantWidget({ className }: AssistantWidgetProps) {
       <div className={cn("fixed right-5 bottom-5 z-50 sm:right-8 sm:bottom-8", className)}>
         <PopoverTrigger
           aria-label={open ? `Close ${ASSISTANT.name}` : `Open ${ASSISTANT.name}`}
-          className="group relative grid size-14 place-items-center rounded-full bg-gradient-to-br from-primary to-[color-mix(in_oklch,var(--primary),var(--brand-red)_35%)] text-primary-foreground shadow-lg transition-transform duration-300 hover:scale-105 focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none motion-safe:animate-in motion-safe:zoom-in-50 motion-safe:fade-in motion-safe:duration-700"
+          className="group relative grid size-14 cursor-pointer place-items-center rounded-full bg-primary text-primary-foreground shadow-lg transition-transform duration-300 hover:scale-105 focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none motion-safe:animate-in motion-safe:zoom-in-50 motion-safe:fade-in motion-safe:duration-700"
         >
           {!open && <span aria-hidden className="absolute inset-0 rounded-full bg-primary/40 motion-safe:animate-ping [animation-iteration-count:3]" />}
           <Sparkles className={cn("absolute size-5 transition-all duration-300", open ? "scale-50 rotate-90 opacity-0" : "scale-100 rotate-0 opacity-100")} />
