@@ -1,7 +1,7 @@
 /** Section headings and intros, adapted from splcg.com (Dec 2026). */
 export const SECTION_COPY = {
   hero: {
-    badge: "Empowering Excellence",
+    specialties: ["Oracle Cloud", "Salesforce", "Data Analytics", "Managed Services"],
     eyebrow: "Oracle · Salesforce · Data Analytics",
     lede: "Partnering for progress: we work closely with you to drive innovation and results across your digital transformation journey.",
     primaryCta: "Talk to our expert",

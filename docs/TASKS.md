@@ -26,6 +26,14 @@ Tracked against `PRD.md`, `ARCHITECTURE.md` and `DESIGN.md`.
 | Sample One phase 4: "horizon rise" ending (headline lights word by word, horizon climbs, CTA arrives; pinned on desktop) and watermark footer | `ending/`, `footer/` |
 | Section copy, PROPEL phases, Oracle and case-study summaries from splcg.com | `src/constants/sectionCopy.ts`, `propel.ts`, `caseStudies.ts` |
 | `constants/routes.ts` | `ROUTES.home`, `ROUTES.sampleOne` |
+| Sample One hero liveness: trusted badge (client logos + real stats), rotating specialty word, services ticker, orange-to-red comet on the horizon rim, white cursor light, floating chips | `hero/trusted-badge.tsx`, `rotating-word.tsx`, `capability-ticker.tsx`, `horizon.tsx` |
+| Logo orange primary + `--brand-red` token used as secondary accent across sections | `globals.css`, `brand_manifest.ts` |
+| Floating back-to-top button (bottom-right, scroll-progress ring) replaces the footer link | `src/components/sample-one/back-to-top.tsx` |
+| Shared foundations extracted: `MediaPlaceholder`, `SmoothScroll`, `MobileNav`, content icons, `useCountUp`, `OFFICES` | `src/components/shared/`, `src/hooks/useCountUp.ts`, `src/constants/offices.ts` |
+| Sample Two (editorial): masthead with live office clocks, inline-capsule headline, curtain reveals, magnetic CTA, ruled proof bar, services index with cursor preview, orange Oracle bento, zig-zag PROPEL timeline, velocity marquee, case accordion, full-orange closing band | `src/components/sample-two/`, `/samples/two` |
+| Sample Three (systems): floating split header with scroll-spy, blur-to-sharp word reveal headline, integration beams into hero frame, metrics ledger, auto-advancing service tabs, Oracle spec grid with scan line, PROPEL scrollytelling, industries matrix, case carousel, converging-beam CTA | `src/components/sample-three/`, `/samples/three` |
+| Hub cards 02 and 03 linked, previews captured from the production build | `public/samples/`, `src/app/page.tsx` |
+| UI-only assistant on all three samples: shadcn Popover launcher, empty state with suggestions, thinking dots, letter-by-letter streamed sample reply, reset, Escape/outside close, reduced-motion instant reply | `src/components/shared/assistant/`, `src/constants/assistant.ts` |
 | Hub card 01 links to Sample One with preview captured from the production build (recaptured after the restyle) | `public/samples/sample-one-preview.png`, `src/app/page.tsx` |
 | Heading token fixed to Young Serif | `--font-heading` in `globals.css` |
 
@@ -33,13 +41,10 @@ Tracked against `PRD.md`, `ARCHITECTURE.md` and `DESIGN.md`.
 
 | Task | Linked | Status |
 |---|---|---|
-| Route Sample Two homepage | PRD R2, ARCHITECTURE | Pending |
-| Route Sample Three homepage | PRD R2, ARCHITECTURE | Pending |
-| Link hub cards 02 and 03 to sample routes | PRD R1/R7 | Pending |
-| Add Sample Two/Three to `constants/routes.ts` | RULES, ARCHITECTURE | Pending |
 | Replace Sample One placeholders with final photography | DESIGN | Pending |
 | Confirm PROPEL letter meanings with SPL (not published on splcg.com) | brand content | Pending |
 | Add typecheck script / CI if needed | README | Pending |
+| Connect the assistant to a real AI backend (needs API, auth, rate limiting per SECURITY.md) | PRD R8 | Pending |
 | Tests | TBD if required | Pending |
 
 ## Order of work (suggested)

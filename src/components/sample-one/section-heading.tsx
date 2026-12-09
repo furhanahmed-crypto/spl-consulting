@@ -32,7 +32,7 @@ export function SectionHeading({
         )}
       >
         <span className="font-mono text-muted-foreground">{index}</span>
-        <span aria-hidden className="h-px w-8 bg-primary/60" />
+        <span aria-hidden className="h-px w-8 bg-gradient-to-r from-primary to-brand-red" />
         {eyebrow}
       </p>
       <h2

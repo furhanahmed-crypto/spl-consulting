@@ -3,7 +3,7 @@
 import { useRef } from "react"
 
 import { PropelWordmark } from "./propel-wordmark"
-import { PHASE_ICONS } from "../content-icons"
+import { PHASE_ICONS } from "@/components/shared/content-icons"
 import { SectionHeading } from "../section-heading"
 import { SpotlightList } from "../spotlight-list"
 import { PROPEL_PHASES } from "@/constants/propel"
@@ -41,10 +41,10 @@ export function PropelSection() {
                 <Icon className="size-5 text-primary" strokeWidth={1.5} />
               </div>
               <h3 className="text-xl leading-snug">{phase.title}</h3>
-              <ul className="mt-auto space-y-3 border-t border-primary/30 pt-5">
+              <ul className="mt-auto space-y-3 border-t border-border/60 pt-5">
                 {phase.steps.map((step) => (
                   <li key={step.slug} className="flex items-center gap-3 text-sm text-muted-foreground">
-                    <span aria-hidden className="size-1 rounded-full bg-primary" />
+                    <span aria-hidden className="size-1 rounded-full bg-brand-red" />
                     {step.title}
                   </li>
                 ))}

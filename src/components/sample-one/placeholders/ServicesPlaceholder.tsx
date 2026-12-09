@@ -1,6 +1,6 @@
 import type { LucideIcon } from "lucide-react"
 
-import { MediaPlaceholder } from "./MediaPlaceholder"
+import { MediaPlaceholder } from "@/components/shared/MediaPlaceholder"
 
 type ServicesPlaceholderProps = { title: string; icon: LucideIcon; className?: string }
 

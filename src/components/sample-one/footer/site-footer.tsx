@@ -1,7 +1,6 @@
 "use client"
 
 import Image from "next/image"
-import { ArrowUp } from "lucide-react"
 import { useRef, useSyncExternalStore } from "react"
 
 import { FooterColumns } from "./footer-columns"
@@ -42,15 +41,12 @@ export function SiteFooter() {
         <a href={`${BRAND.domain}/privacy-policy/`} target="_blank" rel="noopener noreferrer" className="hover:text-foreground">
           Privacy & Terms
         </a>
-        <a href="#top" className="inline-flex h-11 items-center gap-2 hover:text-primary">
-          Back to top <ArrowUp className="size-3.5" />
-        </a>
       </div>
 
-      {/* Closing title card: fully visible, softly lit from the top. */}
+      {/* Closing title card, lit by a light band that flows left to right. */}
       <p
         aria-hidden
-        className="bg-gradient-to-b from-foreground/30 to-foreground/[0.06] bg-clip-text px-6 pt-6 pb-[3vw] text-center font-heading text-[7.4vw] leading-[1.1] tracking-tight whitespace-nowrap text-transparent select-none"
+        className="s1-flow-text px-6 pt-6 pb-[3vw] text-center font-heading text-[7.4vw] leading-[1.1] tracking-tight whitespace-nowrap select-none"
       >
         {BRAND.slogan}
       </p>

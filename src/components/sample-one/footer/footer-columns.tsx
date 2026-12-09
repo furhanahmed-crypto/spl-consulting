@@ -1,22 +1,7 @@
 import { NAV_LINKS } from "@/constants/brandContent"
+import { OFFICES, SOCIAL_LINKS, telHref } from "@/constants/offices"
 import { BRAND } from "../../../../brand_manifest"
 
-const OFFICES = [
-  { label: "United States (HQ)", address: BRAND.contact.addresses.usHq },
-  { label: "United Kingdom", address: BRAND.contact.addresses.uk },
-  { label: "India", address: BRAND.contact.addresses.india },
-  { label: "United Arab Emirates", address: BRAND.contact.addresses.uae },
-] as const
-
-const SOCIALS = [
-  { label: "LinkedIn", href: BRAND.social.linkedin },
-  { label: "X", href: BRAND.social.twitter },
-  { label: "Facebook", href: BRAND.social.facebook },
-  { label: "Instagram", href: BRAND.social.instagram },
-  { label: "YouTube", href: BRAND.social.youtube },
-] as const
-
-const telHref = (phone: string) => `tel:${phone.replace(/\s|-/g, "")}`
 const headingClass = "mb-5 font-mono text-[0.65rem] tracking-[0.3em] text-primary uppercase"
 const linkClass = "text-muted-foreground transition-colors hover:text-foreground"
 
@@ -55,7 +40,7 @@ export function FooterColumns() {
           <li><a href={telHref(BRAND.contact.phoneUk)} className={linkClass}>{BRAND.contact.phoneUk} (UK)</a></li>
         </ul>
         <ul className="mt-6 flex flex-wrap gap-2">
-          {SOCIALS.map((social) => (
+          {SOCIAL_LINKS.map((social) => (
             <li key={social.label}>
               <a
                 href={social.href}

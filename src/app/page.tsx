@@ -23,19 +23,23 @@ const samples: readonly Sample[] = [
   {
     number: "01",
     title: "Sample One",
-    description: "Cinematic and dark-first: 3D hero, glass, parallax and an RPM-gauge finale.",
+    description: "Cinematic and dark-first: night-sky horizon, glass, a pinned services reel and a horizon-rise finale.",
     href: ROUTES.sampleOne,
     preview: "/samples/sample-one-preview.png",
   },
   {
     number: "02",
     title: "Sample Two",
-    description: "Second homepage exploration. Coming soon.",
+    description: "Editorial and magazine-like: giant type, curtain reveals, cursor previews, a bold orange close.",
+    href: ROUTES.sampleTwo,
+    preview: "/samples/sample-two-preview.png",
   },
   {
     number: "03",
     title: "Sample Three",
-    description: "Third homepage exploration. Coming soon.",
+    description: "Systems blueprint: integration beams, scroll-spy nav, auto-playing tabs, PROPEL scrollytelling.",
+    href: ROUTES.sampleThree,
+    preview: "/samples/sample-three-preview.png",
   },
 ]
 
@@ -82,7 +86,7 @@ export default function Home() {
             Homepage samples
           </h1>
           <p className="text-base leading-relaxed text-muted-foreground">
-            Three directions for the landing page. Open a ready sample to explore it.
+            Three directions for the SPL homepage. Open one to explore it.
           </p>
         </div>
 

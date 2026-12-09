@@ -79,7 +79,8 @@ export const BRAND = {
     ogImageHeight: 796,
   },
   colors: {
-    primary: "#fba101",
+    primary: "#f7ab1d", // logo orange
+    accentRed: "#ff1e22", // logo red, secondary accent
     primaryForeground: "#0f0f0f",
     backgroundLight: "#ffffff",
     foregroundLight: "#0a0a0a",

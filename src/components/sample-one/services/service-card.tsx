@@ -25,7 +25,7 @@ export function ServiceCard({ index, total, title, summary, icon: Icon }: Servic
           <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
         </div>
         <h3 className="text-2xl leading-tight">{title}</h3>
-        <p className="border-l-2 border-primary/70 pl-3 text-sm leading-relaxed text-muted-foreground">{summary}</p>
+        <p className="relative pl-4 before:absolute before:inset-y-0 before:left-0 before:w-0.5 before:bg-gradient-to-b before:from-primary before:to-brand-red text-sm leading-relaxed text-muted-foreground">{summary}</p>
       </div>
     </li>
   )

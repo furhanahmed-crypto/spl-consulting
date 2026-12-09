@@ -26,6 +26,13 @@ Long-term decisions and lessons. Update when something important changes.
 | 2026-12-09 | Visual tone is restrained (Aceternity-style reference): hairlines, low-alpha top light, stars, lit horizon arc, watermark text. No orange glows, 3D models or gradient text | Client found glows and the 3D hero childish |
 | 2026-12-09 | Light/shadow effects are white (`--foreground`); orange only for actions, eyebrows and icons | Client: white shine reads premium |
 | 2026-12-09 | Icons stay static (hairline tile + orange line icon; solid orange CTA tile). A wavy liquid fill was tried and rejected | Client feedback |
+| 2026-12-09 | Primary changed to the logo orange `#f7ab1d`; logo red `#ff1e22` added as `--brand-red` (secondary accent, orange-to-red gradients) | Client: use both logo shades across sections |
+| 2026-12-09 | Red only in gradients and tiny dots; no red chips, numbers or "+". PROPEL wordmark fills with the orange-to-red gradient behind a wavy edge that rolls left to right with scroll | Client: solid red looked like an alert |
+| 2026-12-09 | Hero proof uses real figures only (30+ customers, 150+ experts, 50+ certifications) with client logos; no star rating | No published ratings to cite |
+| 2026-12-09 | Three distinct directions: One = cinematic night sky; Two = editorial magazine (orange blocks, curtain reveals, giant type); Three = systems blueprint (dot grid, mono labels, beams, scroll-spy) | Stakeholders compare clearly different layouts and motion, same brand and content |
+| 2026-12-09 | Sample Three headline uses a blur-to-sharp word reveal, not a character scramble | Client: random letters looked wrong |
+| 2026-12-09 | Assistant is UI only: local state, fixed sample reply streamed per character, no network calls. Built on shadcn Popover (added `PopoverClose` export) | Client wants the experience shown before any integration |
+| 2026-12-09 | Pieces used by every sample live in `src/components/shared/`; everything else stays per sample | RULES: share only what is really shared |
 | 2026-12-09 | The RPM meter was a creativity reference only. Ending is a "horizon rise" that completes the hero's dawn horizon | Client request; ties opening and closing together |
 | 2026-12-09 | Case studies show no metrics; only splcg.com summaries | No outcomes are published; none invented |
 

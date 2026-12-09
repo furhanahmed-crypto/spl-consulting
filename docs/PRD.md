@@ -18,7 +18,8 @@ A Next.js marketing sandbox. `/` lists three sample cards. Each sample will beco
 | R4 | Light and dark themes via `next-themes` (dark default) | Must |
 | R5 | Mobile-first, accessible, shadcn/ui-based UI | Must |
 | R6 | Sample content reflects real SPL services (Oracle, Salesforce, Data Analytics, etc.) | Must |
-| R7 | Cards on `/` currently go nowhere until sample routes exist | Current |
+| R8 | Each sample shows a UI-only assistant popover; every question gets a streamed sample reply, no AI integration | Done |
+| R7 | Each hub card links to its sample and shows a preview captured from the built page | Done |
 
 ## User stories
 
@@ -32,7 +33,7 @@ A Next.js marketing sandbox. `/` lists three sample cards. Each sample will beco
 
 - Foundations: Next.js App Router, Tailwind, shadcn/ui, next-themes, fonts, tweakcn tokens
 - Hub page with three sample cards
-- Three homepage sample routes (planned)
+- Three homepage sample routes (`/samples/one`, `/samples/two`, `/samples/three`)
 - Shared brand docs and agent rules
 
 ### Out
@@ -47,7 +48,7 @@ A Next.js marketing sandbox. `/` lists three sample cards. Each sample will beco
 - [ ] `/` shows three labeled sample cards
 - [ ] Dark mode default; light mode toggle works
 - [ ] Brand values are not hardcoded outside `brand_manifest.ts` / CSS tokens
-- [ ] Three sample homepages exist and are reachable (planned)
+- [x] Three sample homepages exist and are reachable
 - [ ] Lint, typecheck and build pass
 - [ ] Docs match what is implemented
 

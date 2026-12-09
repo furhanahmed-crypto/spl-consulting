@@ -1,8 +1,8 @@
 "use client"
 
-import { useEffect, useRef } from "react"
+import { useRef } from "react"
 
-import { FULL_MOTION_QUERY, gsap } from "@/lib/motion"
+import { useCountUp } from "@/hooks/useCountUp"
 
 type StatCounterProps = { value: number; label: string }
 
@@ -10,33 +10,11 @@ type StatCounterProps = { value: number; label: string }
 export function StatCounter({ value, label }: StatCounterProps) {
   const numberRef = useRef<HTMLSpanElement>(null)
 
-  useEffect(() => {
-    const el = numberRef.current
-    if (!el) return
-
-    const mm = gsap.matchMedia()
-    mm.add(FULL_MOTION_QUERY, () => {
-      const counter = { current: 0 }
-      el.textContent = "0"
-      gsap.to(counter, {
-        current: value,
-        duration: 2.2,
-        ease: "power3.out",
-        scrollTrigger: { trigger: el, start: "top 88%", once: true },
-        onUpdate: () => {
-          el.textContent = String(Math.round(counter.current))
-        },
-      })
-      return () => {
-        el.textContent = String(value)
-      }
-    })
-    return () => mm.revert()
-  }, [value])
+  useCountUp(numberRef, value)
 
   return (
     <div className="space-y-2 px-6 py-8">
-      <span aria-hidden className="block h-0.5 w-6 bg-primary" />
+      <span aria-hidden className="block h-0.5 w-6 bg-gradient-to-r from-primary to-brand-red" />
       <p className="font-heading text-5xl tracking-tight text-foreground sm:text-6xl">
         <span ref={numberRef}>{value}</span>
         <span className="text-primary">+</span>

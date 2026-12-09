@@ -25,6 +25,28 @@
   );
 }
 
+/* White cursor light: position comes from --sx / --sy set in JS. */
+.s1-spotlight {
+  background: radial-gradient(
+    520px circle at var(--sx, 50%) var(--sy, 30%),
+    color-mix(in oklch, var(--foreground) 7%, transparent),
+    transparent 65%
+  );
+}
+
+/* A short orange-to-red streak travelling along a circle's rim (see Horizon). */
+.s1-comet {
+  border-radius: 9999px;
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg 338deg,
+    var(--primary) 352deg,
+    var(--brand-red) 358deg,
+    transparent 360deg
+  );
+  mask: radial-gradient(farthest-side, transparent calc(100% - 2px), black calc(100% - 1.5px));
+}
+
 /* Card hover light: --mx / --my set by SpotlightList. */
 .s1-spot-card {
   position: relative;
@@ -60,16 +82,42 @@
   color: transparent;
 }
 
+/* Text lit by a foreground / muted-foreground band that flows left to right.
+   Tiles are half the element wide, so shifting by 100% moves exactly one tile. */
+.s1-flow-text {
+  background-image: linear-gradient(
+    90deg,
+    var(--muted-foreground),
+    var(--foreground),
+    var(--muted-foreground)
+  );
+  background-size: 50% 100%;
+  background-repeat: repeat-x;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
 .s1-outline-text {
   -webkit-text-stroke: 1px color-mix(in oklch, var(--foreground) 22%, transparent);
   color: transparent;
 }
 
 @keyframes s1-twinkle { 50% { opacity: 0.15; } }
+@keyframes s1-comet {
+  0% { transform: rotate(-42deg); opacity: 0; }
+  12%, 88% { opacity: 1; }
+  100% { transform: rotate(42deg); opacity: 0; }
+}
+@keyframes s1-bob { 50% { transform: translateY(-6px); } }
+@keyframes s1-flow-text { to { background-position: 100% 0; } }
 @keyframes s1-marquee { to { transform: translateX(-50%); } }
 
 @media (prefers-reduced-motion: no-preference) {
   .s1-twinkle { animation: s1-twinkle var(--twinkle, 4s) ease-in-out infinite; }
+  .s1-comet { animation: s1-comet 9s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
+  .s1-bob { animation: s1-bob 6s ease-in-out infinite; }
+  .s1-flow-text { animation: s1-flow-text 8s linear infinite; }
   .s1-marquee { animation: s1-marquee 45s linear infinite; }
   .s1-marquee:hover { animation-play-state: paused; }
 }

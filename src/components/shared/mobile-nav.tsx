@@ -13,7 +13,7 @@ import {
   SheetTrigger,
 } from "@/components/ui/sheet"
 import { NAV_LINKS } from "@/constants/brandContent"
-import { BRAND } from "../../../../brand_manifest"
+import { BRAND } from "../../../brand_manifest"
 
 /** Menu sheet for small screens. Links close the sheet before scrolling. */
 export function MobileNav() {
@@ -24,7 +24,7 @@ export function MobileNav() {
           <Menu className="size-5" />
         </Button>
       </SheetTrigger>
-      <SheetContent side="right" className="s1-glass border-l-0">
+      <SheetContent side="right" className="border-l-border/60 bg-background/95 backdrop-blur-xl">
         <SheetHeader>
           <SheetTitle className="font-heading text-2xl">{BRAND.name}</SheetTitle>
           <SheetDescription>{BRAND.slogan}</SheetDescription>

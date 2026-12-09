@@ -1,4 +1,4 @@
-import { MediaPlaceholder } from "./MediaPlaceholder"
+import { MediaPlaceholder } from "@/components/shared/MediaPlaceholder"
 
 type IndustryPlaceholderProps = { industry: string; className?: string }
 

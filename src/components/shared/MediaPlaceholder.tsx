@@ -12,7 +12,7 @@ type MediaPlaceholderProps = {
   /** Parallax depth for the inner layer (read by useSectionMotion). */
   speed?: number
   /** "corner" keeps the label small and out of the way when content sits on top. */
-  labelPosition?: "center" | "corner"
+  labelPosition?: "center" | "corner" | "none"
   className?: string
   children?: ReactNode
 }
@@ -45,15 +45,15 @@ export function MediaPlaceholder({
     >
       <div data-speed={speed} aria-hidden className="absolute -inset-[15%] -z-10">
         <div className="absolute inset-0 bg-[radial-gradient(90%_70%_at_30%_10%,color-mix(in_oklch,var(--foreground)_9%,transparent),transparent_65%)]" />
-        <div className="s1-grid absolute inset-0 opacity-70" />
+        <div className="absolute inset-0 bg-[linear-gradient(color-mix(in_oklch,var(--foreground)_5%,transparent)_1px,transparent_1px),linear-gradient(90deg,color-mix(in_oklch,var(--foreground)_5%,transparent)_1px,transparent_1px)] bg-[size:64px_64px] [mask-image:radial-gradient(ellipse_at_40%_30%,black_10%,transparent_75%)]" />
         <div className="absolute inset-0 bg-[linear-gradient(115deg,transparent_40%,color-mix(in_oklch,var(--foreground)_5%,transparent)_50%,transparent_60%)]" />
       </div>
 
-      {CROP_MARKS.map((position) => (
+      {labelPosition !== "none" && CROP_MARKS.map((position) => (
         <span key={position} aria-hidden className={cn("absolute size-3 border-foreground/25", position)} />
       ))}
 
-      {labelPosition === "corner" ? (
+      {labelPosition === "none" ? null : labelPosition === "corner" ? (
         <p aria-hidden className="absolute top-4 right-5 flex items-center gap-2 font-mono text-[0.6rem] tracking-[0.25em] text-muted-foreground/80 uppercase">
           <Icon className="size-3" strokeWidth={1.5} />
           {label}

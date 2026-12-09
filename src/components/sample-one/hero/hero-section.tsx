@@ -2,6 +2,7 @@
 
 import { useRef } from "react"
 
+import { CapabilityTicker } from "./capability-ticker"
 import { HeroCopy } from "./hero-copy"
 import { useHeroMotion } from "./use-hero-motion"
 import { Horizon } from "../horizon"
@@ -20,12 +21,17 @@ export function HeroSection() {
       <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-svh">
         <div className="s1-top-light absolute inset-0" />
         <div className="s1-grid absolute inset-0" />
+        <div className="s1-spotlight absolute inset-0" />
         <Stars />
       </div>
 
       <HeroCopy />
 
-      <div className="relative mt-20 sm:mt-28">
+      <div data-hero-ticker className="mx-auto mt-16 max-w-6xl px-6 sm:mt-20">
+        <CapabilityTicker />
+      </div>
+
+      <div className="relative mt-16 sm:mt-20">
         <Horizon className="top-0" />
         <div data-hero-media className="relative mx-auto max-w-6xl px-6 pt-14 pb-24 sm:pt-20">
           <HeroPlaceholder />

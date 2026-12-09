@@ -4,7 +4,7 @@ import { useRef } from "react"
 
 import { ServiceCard } from "./service-card"
 import { useHorizontalScroll } from "./use-horizontal-scroll"
-import { SERVICE_ICONS } from "../content-icons"
+import { SERVICE_ICONS } from "@/components/shared/content-icons"
 import { SectionHeading } from "../section-heading"
 import { SERVICES } from "@/constants/brandContent"
 import { SECTION_COPY } from "@/constants/sectionCopy"

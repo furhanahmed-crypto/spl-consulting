@@ -14,7 +14,8 @@ Source: `src/app/globals.css` (tweakcn theme). Do not invent parallel colour sys
 |---|---|---|---|
 | Background | `--background` | `--background` | `#ffffff` / `#070707` |
 | Foreground | `--foreground` | `--foreground` | `#0a0a0a` / `#eeeeee` |
-| Primary | `--primary` | `--primary` | `#fba101` |
+| Primary (logo orange) | `--primary` | `--primary` | `#f7ab1d` |
+| Brand red (logo red, secondary accent) | `--brand-red` | `--brand-red` | `#ff1e22` |
 | Card | `--card` | `--card` | see CSS |
 | Border / muted | `--border`, `--muted` | same | see CSS |
 
@@ -22,7 +23,15 @@ Radius base: `0.6rem`. Shadows and tracking follow CSS variables in `globals.css
 
 ## Sample One tone
 
-Restrained and premium: thin hairline borders, a soft white light from the top, faint grid and stars, a white-rimmed horizon arc and giant faded watermark text. All light, glow and shadow effects use white (`--foreground`). Brand orange is reserved for primary actions, eyebrows and icons, and every section shows roughly 10–15% orange through numbering, the first chip, accent bars and divider lines beside text. No coloured glows, 3D toy shapes or gradient text. Images are placeholders (`src/components/sample-one/placeholders/`) until final photography exists.
+Restrained and premium: thin hairline borders, a soft white light from the top, faint grid and stars, a white-rimmed horizon arc and giant faded watermark text. All light, glow and shadow effects use white (`--foreground`). Brand colours come from the logo: orange `--primary` (#f7ab1d) for primary actions, eyebrows, icons and numbering; red `--brand-red` (#ff1e22) mostly inside orange-to-red gradients (accent bars, dividers, the PROPEL wordmark fill) and as tiny dots or separators. Never solid red on chips, numbers or symbols: it reads as an alert. Every section shows roughly 10–15% brand colour through numbering, the first chip, accent bars and divider lines beside text. No coloured glows, 3D toy shapes or gradient text. The footer slogan uses `.s1-flow-text`: a foreground / muted-foreground band flowing left to right. Images are placeholders (`src/components/sample-one/placeholders/`) until final photography exists.
+
+## Sample Two tone (editorial)
+
+Magazine layout: giant tight-tracked serif, outlined words, an inline image capsule in the headline, hairline rules and margin indexes "(01)". Orange appears as solid blocks (Oracle tile, closing band, round magnetic CTAs). Motion: masked line reveals, clip-path curtain wipes, a cursor-following preview, velocity-reactive marquees. Fine film grain over the page.
+
+## Sample Three tone (systems)
+
+Blueprint: dot grid, ruled cells with "+" registration marks, mono labels written like paths ("02 / oracle-solutions"). Orange-to-red appears as moving beams and progress bars. Motion: headline words rising from blur to sharp, beams flowing along SVG paths, scroll-spy nav, auto-advancing tabs, sticky scrollytelling.
 
 ## Logo and assets
 

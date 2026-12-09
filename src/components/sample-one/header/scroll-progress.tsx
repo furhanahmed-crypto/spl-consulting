@@ -4,7 +4,7 @@ import { useEffect, useRef } from "react"
 
 import { gsap } from "@/lib/motion"
 
-/** Thin white line along the header that fills with page scroll progress. */
+/** Thin orange-to-red line along the header that fills with page scroll progress. */
 export function ScrollProgress() {
   const barRef = useRef<HTMLSpanElement>(null)
 
@@ -31,7 +31,7 @@ export function ScrollProgress() {
     <span
       ref={barRef}
       aria-hidden
-      className="absolute inset-x-6 bottom-0 h-px origin-left scale-x-0 bg-gradient-to-r from-transparent via-foreground/60 to-transparent"
+      className="absolute inset-x-6 bottom-0 h-px origin-left scale-x-0 bg-gradient-to-r from-primary to-brand-red"
     />
   )
 }

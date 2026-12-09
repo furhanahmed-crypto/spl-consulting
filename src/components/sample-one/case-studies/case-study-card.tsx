@@ -31,7 +31,7 @@ export function CaseStudyCard({ index, title, summary, tags }: CaseStudyCardProp
                   key={tag}
                   className={cn(
                     "rounded-full border px-3 py-1 font-mono text-[0.65rem] tracking-widest uppercase",
-                    tagIndex === 0 ? "border-primary/40 bg-primary/10 text-primary" : "border-border/70 bg-background/40",
+                    tagIndex === 0 ? "border-primary/40 bg-primary/10 text-primary" : "border-border/70 bg-background/40 text-muted-foreground",
                   )}
                 >
                   {tag}
@@ -40,7 +40,7 @@ export function CaseStudyCard({ index, title, summary, tags }: CaseStudyCardProp
             </div>
           </div>
           <h3 className="text-2xl leading-tight text-balance sm:text-3xl lg:text-4xl">{title}</h3>
-          <p className="mt-auto border-l-2 border-primary pl-4 text-base leading-relaxed text-muted-foreground">
+          <p className="relative mt-auto pl-5 before:absolute before:inset-y-0 before:left-0 before:w-0.5 before:bg-gradient-to-b before:from-primary before:to-brand-red text-base leading-relaxed text-muted-foreground">
             {summary}
           </p>
         </div>

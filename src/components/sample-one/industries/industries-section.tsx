@@ -2,7 +2,7 @@
 
 import { useRef } from "react"
 
-import { INDUSTRY_ICONS } from "../content-icons"
+import { INDUSTRY_ICONS } from "@/components/shared/content-icons"
 import { ParallaxBackdrop } from "../parallax-backdrop"
 import { IndustryPlaceholder } from "../placeholders/IndustryPlaceholder"
 import { SectionHeading } from "../section-heading"
@@ -40,7 +40,7 @@ export function IndustriesSection() {
               <span className="grid size-12 place-items-center rounded-xl border border-foreground/10 bg-background/40 text-primary backdrop-blur transition-transform duration-500 group-hover:-translate-y-1">
                 <Icon className="size-5" strokeWidth={1.5} />
               </span>
-              <span aria-hidden className="h-0.5 w-8 bg-primary transition-all duration-500 group-hover:w-14" />
+              <span aria-hidden className="h-0.5 w-8 bg-gradient-to-r from-primary to-brand-red transition-all duration-500 group-hover:w-14" />
               <h3 className="text-lg leading-snug sm:text-xl">{industry.title}</h3>
             </li>
             )

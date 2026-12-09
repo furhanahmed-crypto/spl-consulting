@@ -1,0 +1,48 @@
+/* Sample Three: systems / blueprint. Dot grid, hairlines, mono labels, flowing beams.
+   Colours come from globals.css tokens only. */
+
+.s3-dots {
+  background-image: radial-gradient(color-mix(in oklch, var(--foreground) 14%, transparent) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+/* Rotating orange-to-red light running around an element's border. */
+@property --s3-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+.s3-beam-border {
+  position: relative;
+}
+.s3-beam-border::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  border-radius: inherit;
+  pointer-events: none;
+  background: conic-gradient(from var(--s3-angle), transparent 0 68%, var(--primary) 84%, var(--brand-red) 94%, transparent);
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+}
+
+/* A short lit segment travelling along an SVG path (pathLength=100).
+   Hidden with reduced motion; the faint base path still shows the connection. */
+.s3-beam-path {
+  opacity: 0;
+  stroke-dasharray: 12 88;
+  stroke-dashoffset: 100;
+}
+
+@keyframes s3-angle { to { --s3-angle: 360deg; } }
+@keyframes s3-beam { to { stroke-dashoffset: 0; } }
+@keyframes s3-blink { 50% { opacity: 0; } }
+@keyframes s3-progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+@media (prefers-reduced-motion: no-preference) {
+  .s3-beam-border::before { animation: s3-angle 4s linear infinite; }
+  .s3-beam-path { opacity: 1; animation: s3-beam var(--beam-duration, 3.2s) linear infinite; }
+  .s3-blink { animation: s3-blink 1.1s steps(1) infinite; }
+  .s3-progress { animation: s3-progress var(--progress-duration, 6s) linear forwards; }
+  .s3-progress[data-paused="true"] { animation-play-state: paused; }
+}

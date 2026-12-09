@@ -10,7 +10,7 @@ import { ROUTES } from "@/constants/routes"
 import { cn } from "@/lib/utils"
 import { BRAND } from "../../../../brand_manifest"
 import { CtaLink } from "../cta-link"
-import { MobileNav } from "./mobile-nav"
+import { MobileNav } from "@/components/shared/mobile-nav"
 import { ScrollProgress } from "./scroll-progress"
 
 const SCROLLED_AFTER_PX = 24
@@ -55,7 +55,7 @@ export function SiteHeader() {
               className="group relative rounded-full px-3 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
             >
               {link.label}
-              <span className="absolute inset-x-3 bottom-1 h-px origin-left scale-x-0 bg-foreground/70 transition-transform duration-300 group-hover:scale-x-100" />
+              <span className="absolute inset-x-3 bottom-1 h-px origin-left scale-x-0 bg-gradient-to-r from-primary to-brand-red transition-transform duration-300 group-hover:scale-x-100" />
             </a>
           ))}
         </nav>

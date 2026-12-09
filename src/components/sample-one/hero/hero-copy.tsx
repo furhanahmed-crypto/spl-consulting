@@ -1,3 +1,5 @@
+import { RotatingWord } from "./rotating-word"
+import { TrustedBadge } from "./trusted-badge"
 import { CtaLink } from "../cta-link"
 import { SECTION_COPY } from "@/constants/sectionCopy"
 import { cn } from "@/lib/utils"
@@ -18,12 +20,14 @@ export function HeroCopy() {
         className="inline-flex items-center gap-3 rounded-full border border-foreground/10 bg-foreground/[0.03] p-1 pr-4 text-xs"
       >
         <span className="inline-flex items-center gap-2 rounded-full bg-foreground/[0.08] px-3 py-1 whitespace-nowrap text-foreground">
-          <span aria-hidden className="size-1.5 rounded-full bg-primary" />
+          <span aria-hidden className="relative flex size-1.5">
+            <span className="absolute inset-0 rounded-full bg-brand-red motion-safe:animate-ping" />
+            <span className="relative size-1.5 rounded-full bg-primary" />
+          </span>
           {BRAND.name}
         </span>
         <span className="text-muted-foreground">
-          {copy.badge}
-          <span className="hidden sm:inline"> since {BRAND.founded}</span>
+          Specialists in <RotatingWord words={copy.specialties} />
         </span>
       </p>
 
@@ -43,9 +47,10 @@ export function HeroCopy() {
       </h1>
 
       <div className="mt-10 grid gap-8 lg:grid-cols-[minmax(0,32rem)_auto] lg:items-end lg:justify-between">
-        <p data-intro className="text-base leading-relaxed text-pretty text-muted-foreground sm:text-lg">
-          {copy.lede}
-        </p>
+        <div data-intro className="min-w-0 space-y-6">
+          <p className="text-base leading-relaxed text-pretty text-muted-foreground sm:text-lg">{copy.lede}</p>
+          <TrustedBadge />
+        </div>
         <div data-intro className="flex flex-wrap items-center gap-x-6 gap-y-3">
           <CtaLink href="#contact">{copy.primaryCta}</CtaLink>
           <CtaLink href="#case-studies" variant="quiet">

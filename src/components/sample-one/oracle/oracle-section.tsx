@@ -2,8 +2,8 @@
 
 import { useRef } from "react"
 
-import { ORACLE_ICONS } from "../content-icons"
-import { MediaPlaceholder } from "../placeholders/MediaPlaceholder"
+import { ORACLE_ICONS } from "@/components/shared/content-icons"
+import { MediaPlaceholder } from "@/components/shared/MediaPlaceholder"
 import { SectionHeading } from "../section-heading"
 import { SpotlightList } from "../spotlight-list"
 import { ORACLE_SOLUTIONS } from "@/constants/brandContent"

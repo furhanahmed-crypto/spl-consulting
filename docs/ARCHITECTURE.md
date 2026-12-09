@@ -25,6 +25,12 @@ brand_manifest.ts      # brand source of truth
 public/brand|images/   # logo, mark, OG image, badges, service/industry/client/case-study images
 src/constants/brandContent.ts  # real SPL services, industries, stats, clients
 src/constants/{propel,caseStudies,sectionCopy,routes}.ts  # PROPEL phases, case studies, section copy, routes
+src/components/shared/assistant/ # UI-only assistant popover (launcher, panel, streaming hook)
+src/constants/assistant.ts     # assistant copy, sample reply, timings
+src/components/shared/         # MediaPlaceholder, SmoothScroll, MobileNav, content icons (used by all samples)
+src/components/sample-two/     # Sample Two sections (editorial)
+src/components/sample-three/   # Sample Three sections (systems)
+src/constants/offices.ts       # offices with time zones, social links
 src/components/sample-one/     # Sample One sections (header, hero, trust, services, oracle, propel, industries, case-studies, ending, footer)
 src/hooks/useSectionMotion.ts  # scroll reveal + parallax
 src/lib/motion.ts              # GSAP + ScrollTrigger registration, motion media queries
@@ -39,8 +45,8 @@ Folders such as `hooks/`, `services/`, `constants/`, `types/` are added only whe
 |---|---|---|
 | `/` | Done (hub shell) | Three sample cards |
 | `/samples/one` | Done | Homepage sample 1 (cinematic, dark-first) |
-| `/samples/two` | Planned | Homepage sample 2 |
-| `/samples/three` | Planned | Homepage sample 3 |
+| `/samples/two` | Done | Homepage sample 2 (editorial, magazine layout) |
+| `/samples/three` | Done | Homepage sample 3 (systems / blueprint) |
 
 Routes live in `src/constants/routes.ts`.
 

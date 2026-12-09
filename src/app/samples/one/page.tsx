@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 
 import { SiteHeader } from "@/components/sample-one/header/site-header"
+import { BackToTop } from "@/components/sample-one/back-to-top"
 import { CaseStudiesSection } from "@/components/sample-one/case-studies/case-studies-section"
 import { EndingSection } from "@/components/sample-one/ending/ending-section"
 import { SiteFooter } from "@/components/sample-one/footer/site-footer"
@@ -10,7 +11,8 @@ import { OracleSection } from "@/components/sample-one/oracle/oracle-section"
 import { PropelSection } from "@/components/sample-one/propel/propel-section"
 import { ServicesSection } from "@/components/sample-one/services/services-section"
 import { TrustBand } from "@/components/sample-one/trust/trust-band"
-import { SmoothScroll } from "@/components/sample-one/smooth-scroll"
+import { AssistantWidget } from "@/components/shared/assistant/assistant-widget"
+import { SmoothScroll } from "@/components/shared/smooth-scroll"
 import "@/components/sample-one/sample-one.css"
 
 export const metadata: Metadata = {
@@ -33,6 +35,8 @@ export default function SampleOnePage() {
         <EndingSection />
       </main>
       <SiteFooter />
+      <BackToTop />
+      <AssistantWidget />
     </SmoothScroll>
   )
 }
