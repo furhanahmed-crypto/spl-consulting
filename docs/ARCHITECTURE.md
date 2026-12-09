@@ -26,6 +26,10 @@ public/brand|images/   # logo, mark, OG image, badges, service/industry/client/c
 src/constants/brandContent.ts  # real SPL services, industries, stats, clients
 src/constants/{propel,caseStudies,sectionCopy,routes}.ts  # PROPEL phases, case studies, section copy, routes
 src/components/shared/assistant/ # UI-only assistant popover (launcher, panel, streaming hook)
+src/lib/fonts.ts               # per-sample heading fonts (Ovo, Geist)
+src/lib/themeMode.ts           # ?mode=light|dark pre-paint script, URL sync, link helper
+src/constants/samples.ts       # hub sample list and preview paths
+src/components/hub/            # hub sample card
 src/constants/assistant.ts     # assistant copy, sample reply, timings
 src/components/shared/         # MediaPlaceholder, SmoothScroll, MobileNav, content icons (used by all samples)
 src/components/sample-two/     # Sample Two sections (editorial)

@@ -12,7 +12,9 @@ import { PropelSection } from "@/components/sample-one/propel/propel-section"
 import { ServicesSection } from "@/components/sample-one/services/services-section"
 import { TrustBand } from "@/components/sample-one/trust/trust-band"
 import { AssistantWidget } from "@/components/shared/assistant/assistant-widget"
+import { FontScope } from "@/components/shared/font-scope"
 import { SmoothScroll } from "@/components/shared/smooth-scroll"
+import { sampleOneHeading } from "@/lib/fonts"
 import "@/components/sample-one/sample-one.css"
 
 export const metadata: Metadata = {
@@ -22,21 +24,23 @@ export const metadata: Metadata = {
 
 export default function SampleOnePage() {
   return (
-    <SmoothScroll>
-      <SiteHeader />
-      <main className="overflow-x-clip">
-        <HeroSection />
-        <TrustBand />
-        <ServicesSection />
-        <OracleSection />
-        <PropelSection />
-        <IndustriesSection />
-        <CaseStudiesSection />
-        <EndingSection />
-      </main>
-      <SiteFooter />
-      <BackToTop />
-      <AssistantWidget />
-    </SmoothScroll>
+    <FontScope variableClass={sampleOneHeading.variable}>
+      <SmoothScroll>
+        <SiteHeader />
+        <main className="overflow-x-clip">
+          <HeroSection />
+          <TrustBand />
+          <ServicesSection />
+          <OracleSection />
+          <PropelSection />
+          <IndustriesSection />
+          <CaseStudiesSection />
+          <EndingSection />
+        </main>
+        <SiteFooter />
+        <BackToTop />
+        <AssistantWidget />
+      </SmoothScroll>
+    </FontScope>
   )
 }

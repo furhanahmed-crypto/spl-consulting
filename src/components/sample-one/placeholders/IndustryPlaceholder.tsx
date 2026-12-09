@@ -9,6 +9,7 @@ export function IndustryPlaceholder({ industry, className }: IndustryPlaceholder
       label="Industry image"
       hint={industry}
       labelPosition="corner"
+      bordered={false}
       speed={0.25}
       className={className}
     >

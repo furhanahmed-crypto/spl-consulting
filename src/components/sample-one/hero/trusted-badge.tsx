@@ -1,6 +1,6 @@
-import Image from "next/image"
 import { Plus } from "lucide-react"
 
+import { LogoPlaceholder } from "@/components/shared/LogoPlaceholder"
 import { CLIENTS, STATS } from "@/constants/brandContent"
 import { cn } from "@/lib/utils"
 
@@ -13,9 +13,7 @@ export function TrustedBadge({ className }: { className?: string }) {
     <div className={cn("s1-glass inline-flex max-w-full items-center gap-4 rounded-2xl py-3 pr-5 pl-3", className)}>
       <div className="flex shrink-0 -space-x-3">
         {AVATAR_CLIENTS.map((client) => (
-          <span key={client.name} className="grid size-11 place-items-center overflow-hidden rounded-full bg-white ring-2 ring-background">
-            <Image src={client.logo} alt={client.name} width={88} height={40} className="h-auto w-[120%] max-w-none object-contain" />
-          </span>
+          <LogoPlaceholder key={client.name} name={client.name} variant="avatar" />
         ))}
         <span className="grid size-11 place-items-center rounded-full bg-gradient-to-br from-primary to-brand-red text-primary-foreground ring-2 ring-background">
           <Plus className="size-4" aria-hidden />

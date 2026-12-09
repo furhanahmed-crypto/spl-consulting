@@ -12,10 +12,10 @@ A Next.js marketing sandbox. `/` lists three sample cards. Each sample will beco
 
 | ID | Requirement | Priority |
 |---|---|---|
-| R1 | Hub at `/` with three cards: Sample One, Sample Two, Sample Three | Must |
+| R1 | Hub at `/` with six cards: each sample in dark and in light, previews captured from the built pages | Must |
 | R2 | Each sample is a full homepage redesign for SPL Consulting | Must |
 | R3 | Brand name, contact, fonts and colours come from `brand_manifest.ts` / design tokens | Must |
-| R4 | Light and dark themes via `next-themes` (dark default) | Must |
+| R4 | Light and dark themes via `next-themes` (dark default); `?mode=light|dark` opens any page in that theme for sharing | Must |
 | R5 | Mobile-first, accessible, shadcn/ui-based UI | Must |
 | R6 | Sample content reflects real SPL services (Oracle, Salesforce, Data Analytics, etc.) | Must |
 | R8 | Each sample shows a UI-only assistant popover; every question gets a streamed sample reply, no AI integration | Done |

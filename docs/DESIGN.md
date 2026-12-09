@@ -40,6 +40,20 @@ Blueprint: dot grid, ruled cells with "+" registration marks, mono labels writte
 - Mark (`/brand/mark.png`) for compact spots. Icons in `src/app/` (`icon.png`, `apple-icon.png`, `favicon.ico`).
 - Imagery lives in `public/images/*`; copy and paths in `src/constants/brandContent.ts`. Client logos and badges are SPL's own, from splcg.com.
 
+## Typography per sample
+
+| Sample | Headings | Body |
+|---|---|---|
+| One | Ovo | Libre Baskerville |
+| Two | Young Serif | Libre Baskerville |
+| Three | Geist | Libre Baskerville (mono labels: IBM Plex Mono) |
+
+Fonts load in `src/lib/fonts.ts` under the `--font-young-serif` variable; `FontScope` swaps it per sample page, including portalled UI.
+
+## Images and logos
+
+Every image slot is a `MediaPlaceholder` with a visible `border-border` frame; background slots behind content pass `bordered={false}`. Client logos use `LogoPlaceholder` until approved artwork exists.
+
 ## Typography
 
 | Role | Font | Usage |

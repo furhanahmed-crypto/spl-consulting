@@ -1,15 +1,15 @@
 "use client"
 
-import Image from "next/image"
 import { useRef } from "react"
 
 import { useEditorialMotion } from "../use-editorial-motion"
+import { LogoPlaceholder } from "@/components/shared/LogoPlaceholder"
 import { CLIENTS, STATS } from "@/constants/brandContent"
 import { SECTION_COPY } from "@/constants/sectionCopy"
 
 const copy = SECTION_COPY.trust
 
-/** Ruled stats ledger and a client logo grid that warms to colour on hover. */
+/** Ruled stats ledger and a grid of client logo slots. */
 export function ProofBar() {
   const rootRef = useRef<HTMLElement>(null)
   useEditorialMotion(rootRef)
@@ -45,13 +45,7 @@ export function ProofBar() {
         <ul className="mt-10 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-border/70 bg-border/70 sm:grid-cols-4 lg:grid-cols-7">
           {CLIENTS.map((client) => (
             <li key={client.name} className="grid place-items-center bg-background p-6">
-              <Image
-                src={client.logo}
-                alt={client.name}
-                width={227}
-                height={101}
-                className="h-12 w-auto rounded-lg grayscale opacity-70 transition duration-500 hover:grayscale-0 hover:opacity-100"
-              />
+              <LogoPlaceholder name={client.name} className="h-12 w-full border-0 bg-transparent" />
             </li>
           ))}
         </ul>

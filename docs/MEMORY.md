@@ -32,6 +32,9 @@ Long-term decisions and lessons. Update when something important changes.
 | 2026-12-09 | Three distinct directions: One = cinematic night sky; Two = editorial magazine (orange blocks, curtain reveals, giant type); Three = systems blueprint (dot grid, mono labels, beams, scroll-spy) | Stakeholders compare clearly different layouts and motion, same brand and content |
 | 2026-12-09 | Sample Three headline uses a blur-to-sharp word reveal, not a character scramble | Client: random letters looked wrong |
 | 2026-12-09 | Assistant is UI only: local state, fixed sample reply streamed per character, no network calls. Built on shadcn Popover (added `PopoverClose` export) | Client wants the experience shown before any integration |
+| 2026-12-09 | Heading fonts differ per sample (One Ovo, Two Young Serif, Three Geist), swapped by scoping `--font-young-serif` | Stronger contrast between the three directions |
+| 2026-12-09 | Theme share links use `?mode=`; a static inline script seeds next-themes' stored theme before paint. Hub cards are plain `<a>` so the script runs | Client shares dark and light links; soft navigation skipped the script |
+| 2026-12-09 | Client logos shown as placeholders for now | Client request until logo usage is approved |
 | 2026-12-09 | Pieces used by every sample live in `src/components/shared/`; everything else stays per sample | RULES: share only what is really shared |
 | 2026-12-09 | The RPM meter was a creativity reference only. Ending is a "horizon rise" that completes the hero's dawn horizon | Client request; ties opening and closing together |
 | 2026-12-09 | Case studies show no metrics; only splcg.com summaries | No outcomes are published; none invented |

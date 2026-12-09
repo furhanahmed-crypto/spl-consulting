@@ -11,7 +11,7 @@ export function HeroPlaceholder() {
       label="Hero image"
       hint="Team or client workshop, wide 16:7, dark grade"
       speed={0.3}
-      className="aspect-[4/3] rounded-[1.75rem] border border-foreground/10 sm:aspect-[16/7]"
+      className="aspect-[4/3] rounded-[1.75rem] sm:aspect-[16/7]"
     >
       <p className="s1-glass s1-bob absolute bottom-5 left-5 rounded-xl px-4 py-3 text-sm">
         <span className="font-heading text-xl text-primary">{experts.value}+</span>

@@ -33,7 +33,7 @@ export function IndustriesMatrix() {
             return (
               <li key={industry.title} data-reveal={(index % 4) * 0.06} className="group relative flex aspect-square flex-col justify-between overflow-hidden border-r border-b border-border/70 p-5 sm:p-7">
                 <div aria-hidden className="absolute inset-0 -z-10 translate-y-full transition-transform duration-700 ease-[cubic-bezier(0.65,0,0.35,1)] group-hover:translate-y-0">
-                  <MediaPlaceholder label="Industry image" hint={industry.title} labelPosition="corner" className="size-full" />
+                  <MediaPlaceholder label="Industry image" hint={industry.title} labelPosition="corner" bordered={false} className="size-full" />
                   <div className="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-transparent" />
                 </div>
                 <div className="flex items-start justify-between">

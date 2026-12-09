@@ -11,6 +11,8 @@ type MediaPlaceholderProps = {
   icon?: LucideIcon
   /** Parallax depth for the inner layer (read by useSectionMotion). */
   speed?: number
+  /** Hairline frame. Turn off when the slot is a background behind other content. */
+  bordered?: boolean
   /** "corner" keeps the label small and out of the way when content sits on top. */
   labelPosition?: "center" | "corner" | "none"
   className?: string
@@ -34,6 +36,7 @@ export function MediaPlaceholder({
   icon: Icon = ImageIcon,
   speed,
   labelPosition = "center",
+  bordered = true,
   className,
   children,
 }: MediaPlaceholderProps) {
@@ -41,7 +44,7 @@ export function MediaPlaceholder({
     <div
       role="img"
       aria-label={`Image placeholder: ${label}${hint ? `, ${hint}` : ""}`}
-      className={cn("relative isolate overflow-hidden bg-card", className)}
+      className={cn("relative isolate overflow-hidden bg-card", bordered && "border border-border", className)}
     >
       <div data-speed={speed} aria-hidden className="absolute -inset-[15%] -z-10">
         <div className="absolute inset-0 bg-[radial-gradient(90%_70%_at_30%_10%,color-mix(in_oklch,var(--foreground)_9%,transparent),transparent_65%)]" />

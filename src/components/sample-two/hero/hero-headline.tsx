@@ -25,9 +25,9 @@ export function HeroHeadline() {
           <span className="text-primary">Growth</span>
           <span
             data-capsule
-            className="mx-[0.18em] inline-block h-[0.74em] w-[1.9em] translate-y-[0.04em] overflow-hidden rounded-full border border-foreground/15 align-baseline"
+            className="mx-[0.18em] inline-block h-[0.74em] w-[1.9em] translate-y-[0.04em] overflow-hidden rounded-full border border-border align-baseline"
           >
-            <MediaPlaceholder label="Hero inline image" labelPosition="none" className="size-full" />
+            <MediaPlaceholder label="Hero inline image" labelPosition="none" bordered={false} className="size-full" />
           </span>
           with
         </Line>

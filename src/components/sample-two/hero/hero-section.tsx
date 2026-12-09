@@ -57,9 +57,9 @@ export function HeroSection() {
           </div>
         </div>
 
-        <div data-curtain className="relative mt-14 overflow-hidden rounded-[2rem] border border-border/70">
+        <div data-curtain className="relative mt-14 overflow-hidden rounded-[2rem] border border-border">
           <div data-curtain-zoom>
-            <MediaPlaceholder label="Hero image" hint="Wide editorial photo: SPL team in a client workshop" speed={0.25} className="aspect-[4/3] sm:aspect-[21/9]" />
+            <MediaPlaceholder label="Hero image" hint="Wide editorial photo: SPL team in a client workshop" speed={0.25} bordered={false} className="aspect-[4/3] sm:aspect-[21/9]" />
           </div>
           <p className="absolute bottom-5 left-5 rounded-full bg-background/80 px-4 py-2 font-mono text-[0.65rem] tracking-[0.2em] uppercase backdrop-blur">
             {copy.eyebrow}

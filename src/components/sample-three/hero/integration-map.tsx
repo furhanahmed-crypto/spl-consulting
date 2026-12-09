@@ -58,7 +58,7 @@ export function IntegrationMap() {
 
       <ul className="relative flex flex-wrap gap-3 lg:flex-col lg:gap-14">{LEFT.map((index) => <Node key={index} index={index} />)}</ul>
 
-      <div data-beam-target className="relative overflow-hidden rounded-xl border border-border/80 bg-card shadow-2xl">
+      <div data-beam-target className="relative overflow-hidden rounded-xl border border-border bg-card shadow-2xl">
         <div className="flex items-center justify-between border-b border-border/70 px-4 py-2.5">
           <span className="flex gap-1.5" aria-hidden>
             {[0, 1, 2].map((dot) => <span key={dot} className="size-2.5 rounded-full bg-foreground/15" />)}
@@ -68,7 +68,7 @@ export function IntegrationMap() {
             <span className="size-1.5 rounded-full bg-primary motion-safe:animate-pulse" /> live
           </span>
         </div>
-        <MediaPlaceholder label="Hero image" hint="Consultants at work, 16:10" speed={0.2} className="aspect-[16/10]" />
+        <MediaPlaceholder label="Hero image" hint="Consultants at work, 16:10" speed={0.2} bordered={false} className="aspect-[16/10]" />
         <span className="absolute top-14 left-1/2 grid size-14 -translate-x-1/2 place-items-center rounded-xl border border-border bg-background shadow-lg">
           <Image src={BRAND.logo.mark} alt="" width={64} height={64} className="size-8" />
         </span>

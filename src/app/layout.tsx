@@ -4,6 +4,7 @@ import { Libre_Baskerville, Young_Serif } from "next/font/google";
 import { BRAND } from "../../brand_manifest";
 import { OrganizationJsonLd } from "@/components/organization-json-ld";
 import { ThemeProvider } from "@/components/theme-provider";
+import { THEME_MODE_SCRIPT } from "@/lib/themeMode";
 
 import "./globals.css";
 
@@ -60,6 +61,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       suppressHydrationWarning
     >
       <body className="flex min-h-full flex-col font-sans">
+        {/* Must run before ThemeProvider reads the stored theme. Static string, no user input. */}
+        <script dangerouslySetInnerHTML={{ __html: THEME_MODE_SCRIPT }} />
         <OrganizationJsonLd />
         <ThemeProvider
           attribute="class"

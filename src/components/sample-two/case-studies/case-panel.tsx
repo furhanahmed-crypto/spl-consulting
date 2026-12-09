@@ -18,7 +18,7 @@ export function CasePanel({ index, title, summary, tags, isActive, onActivate }:
     <li
       onPointerEnter={onActivate}
       className={cn(
-        "relative min-h-[26rem] overflow-hidden rounded-[1.75rem] border border-border/70 transition-[flex-grow] duration-700 ease-[cubic-bezier(0.65,0,0.35,1)] lg:min-h-0",
+        "relative min-h-[26rem] overflow-hidden rounded-[1.75rem] border border-border transition-[flex-grow] duration-700 ease-[cubic-bezier(0.65,0,0.35,1)] lg:min-h-0",
         isActive ? "lg:grow-[4]" : "lg:grow",
       )}
     >
@@ -33,7 +33,7 @@ export function CasePanel({ index, title, summary, tags, isActive, onActivate }:
       </button>
 
       <div className="absolute inset-0 -z-10">
-        <MediaPlaceholder label="Case study image" hint={tags[1]} labelPosition={isActive ? "corner" : "none"} className="size-full" />
+        <MediaPlaceholder label="Case study image" hint={tags[1]} labelPosition={isActive ? "corner" : "none"} bordered={false} className="size-full" />
         <div className="absolute inset-0 bg-gradient-to-t from-background via-background/70 to-background/10" />
       </div>
 

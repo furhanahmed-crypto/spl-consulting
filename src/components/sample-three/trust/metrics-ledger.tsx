@@ -1,9 +1,9 @@
 "use client"
 
-import Image from "next/image"
 import { useRef } from "react"
 
 import { MetricCell } from "./metric-cell"
+import { LogoPlaceholder } from "@/components/shared/LogoPlaceholder"
 import { CLIENTS, STATS } from "@/constants/brandContent"
 import { SECTION_COPY } from "@/constants/sectionCopy"
 import { useSectionMotion } from "@/hooks/useSectionMotion"
@@ -34,7 +34,7 @@ export function MetricsLedger() {
         <ul data-reveal="0.18" className="grid grid-cols-2 border-x border-b border-border/70 sm:grid-cols-4 lg:grid-cols-7">
           {CLIENTS.map((client) => (
             <li key={client.name} className="grid place-items-center border-border/70 p-5 not-last:border-r">
-              <Image src={client.logo} alt={client.name} width={227} height={101} className="h-10 w-auto rounded-md opacity-75 transition-opacity hover:opacity-100" />
+              <LogoPlaceholder name={client.name} className="h-10 w-full border-0 bg-transparent" />
             </li>
           ))}
         </ul>

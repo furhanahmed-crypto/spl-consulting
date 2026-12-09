@@ -11,7 +11,9 @@ import { PropelScrolly } from "@/components/sample-three/propel/propel-scrolly"
 import { ServicesTabs } from "@/components/sample-three/services/services-tabs"
 import { MetricsLedger } from "@/components/sample-three/trust/metrics-ledger"
 import { AssistantWidget } from "@/components/shared/assistant/assistant-widget"
+import { FontScope } from "@/components/shared/font-scope"
 import { SmoothScroll } from "@/components/shared/smooth-scroll"
+import { sampleThreeHeading } from "@/lib/fonts"
 import "@/components/sample-three/sample-three.css"
 
 export const metadata: Metadata = {
@@ -21,20 +23,22 @@ export const metadata: Metadata = {
 
 export default function SampleThreePage() {
   return (
-    <SmoothScroll>
-      <SiteHeader />
-      <main className="overflow-x-clip">
-        <HeroSection />
-        <MetricsLedger />
-        <ServicesTabs />
-        <OracleGrid />
-        <PropelScrolly />
-        <IndustriesMatrix />
-        <CaseCarousel />
-        <EndingSection />
-      </main>
-      <SiteFooter />
-      <AssistantWidget />
-    </SmoothScroll>
+    <FontScope variableClass={sampleThreeHeading.variable}>
+      <SmoothScroll>
+        <SiteHeader />
+        <main className="overflow-x-clip">
+          <HeroSection />
+          <MetricsLedger />
+          <ServicesTabs />
+          <OracleGrid />
+          <PropelScrolly />
+          <IndustriesMatrix />
+          <CaseCarousel />
+          <EndingSection />
+        </main>
+        <SiteFooter />
+        <AssistantWidget />
+      </SmoothScroll>
+    </FontScope>
   )
 }

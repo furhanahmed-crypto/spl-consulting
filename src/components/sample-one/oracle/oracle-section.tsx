@@ -24,7 +24,7 @@ export function OracleSection() {
           <SectionHeading index="02" eyebrow={copy.eyebrow} title={copy.title} lede={copy.lede} />
           <div data-reveal="0.2" className="relative h-64 sm:h-72">
             <div data-speed="0.4" className="absolute inset-y-0 left-0 w-[78%]">
-              <MediaPlaceholder label="Oracle image" hint="Consultant with an Oracle Cloud dashboard" className="size-full rounded-[1.5rem] border border-border/70" />
+              <MediaPlaceholder label="Oracle image" hint="Consultant with an Oracle Cloud dashboard" className="size-full rounded-[1.5rem]" />
             </div>
             <div data-speed="-0.6" className="s1-glass absolute right-0 bottom-[-12%] w-[46%] rounded-[1.25rem] p-1.5">
               <MediaPlaceholder label="Detail" hint="Quote-to-cash workflow" className="aspect-[4/3] rounded-[1rem]" />

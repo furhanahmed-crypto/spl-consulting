@@ -34,6 +34,10 @@ Tracked against `PRD.md`, `ARCHITECTURE.md` and `DESIGN.md`.
 | Sample Three (systems): floating split header with scroll-spy, blur-to-sharp word reveal headline, integration beams into hero frame, metrics ledger, auto-advancing service tabs, Oracle spec grid with scan line, PROPEL scrollytelling, industries matrix, case carousel, converging-beam CTA | `src/components/sample-three/`, `/samples/three` |
 | Hub cards 02 and 03 linked, previews captured from the production build | `public/samples/`, `src/app/page.tsx` |
 | UI-only assistant on all three samples: shadcn Popover launcher, empty state with suggestions, thinking dots, letter-by-letter streamed sample reply, reset, Escape/outside close, reduced-motion instant reply | `src/components/shared/assistant/`, `src/constants/assistant.ts` |
+| Per-sample heading fonts: One Ovo, Two Young Serif, Three Geist; Libre Baskerville body everywhere | `src/lib/fonts.ts`, `src/components/shared/font-scope.tsx` |
+| `?mode=light|dark` share links (pre-paint script, toggle keeps URL in sync) | `src/lib/themeMode.ts`, `layout.tsx`, `theme-toggle.tsx` |
+| Hub shows six cards (dark row, light row) with six previews | `src/app/page.tsx`, `src/components/hub/`, `public/samples/sample-*-{dark,light}.png` |
+| Visible `border-border` on all image placeholders (not backgrounds); client logos replaced by `LogoPlaceholder` | `MediaPlaceholder.tsx`, `LogoPlaceholder.tsx` |
 | Hub card 01 links to Sample One with preview captured from the production build (recaptured after the restyle) | `public/samples/sample-one-preview.png`, `src/app/page.tsx` |
 | Heading token fixed to Young Serif | `--font-heading` in `globals.css` |
 

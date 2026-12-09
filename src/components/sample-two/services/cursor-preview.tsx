@@ -21,11 +21,11 @@ export function CursorPreview({ previewRef, title, icon, visible }: CursorPrevie
     >
       <div
         className={cn(
-          "overflow-hidden rounded-2xl border border-foreground/15 bg-background shadow-2xl transition-all duration-500 ease-out",
+          "overflow-hidden rounded-2xl border border-border bg-background shadow-2xl transition-all duration-500 ease-out",
           visible ? "scale-100 rotate-0 opacity-100" : "scale-50 -rotate-6 opacity-0",
         )}
       >
-        <MediaPlaceholder key={title} label="Service image" hint={title} icon={icon} className="aspect-[4/3]" />
+        <MediaPlaceholder key={title} label="Service image" hint={title} icon={icon} bordered={false} className="aspect-[4/3]" />
       </div>
     </div>
   )

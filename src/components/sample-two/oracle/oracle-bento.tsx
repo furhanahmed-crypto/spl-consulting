@@ -33,9 +33,9 @@ export function OracleBento() {
           const Icon = ORACLE_ICONS[index]
           return (
             <article key={solution.title} data-fade={index * 0.08} className="group flex flex-col gap-5 rounded-[2rem] border border-border/70 bg-card/40 p-3">
-              <div data-curtain className="overflow-hidden rounded-[1.5rem]">
+              <div data-curtain className="overflow-hidden rounded-[1.5rem] border border-border">
                 <div data-curtain-zoom>
-                  <MediaPlaceholder label="Oracle image" hint={solution.title} icon={Icon} labelPosition="corner" className="aspect-[16/10]" />
+                  <MediaPlaceholder label="Oracle image" hint={solution.title} icon={Icon} labelPosition="corner" bordered={false} className="aspect-[16/10]" />
                 </div>
               </div>
               <div className="space-y-2 px-4 pb-4">
