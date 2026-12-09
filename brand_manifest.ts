@@ -5,7 +5,7 @@
 export const BRAND = {
   name: "SPL Consulting",
   shortName: "SPL",
-  legalName: "TBD",
+  legalName: "SPL Consulting",
   tagline: "Driving Business Growth with Strategic Solutions",
   slogan: "Empowering Excellence",
   founded: 2010,

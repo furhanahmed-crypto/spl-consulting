@@ -1,0 +1,75 @@
+/* Sample One visual primitives. Restrained: hairlines and white (foreground) light only.
+   Brand orange is reserved for actions, eyebrows and icons. */
+
+.s1-glass {
+  background: color-mix(in oklch, var(--background) 60%, transparent);
+  border: 1px solid color-mix(in oklch, var(--foreground) 10%, transparent);
+  backdrop-filter: blur(16px) saturate(130%);
+  box-shadow: inset 0 1px 0 color-mix(in oklch, var(--foreground) 6%, transparent);
+}
+
+.s1-grid {
+  background-image:
+    linear-gradient(color-mix(in oklch, var(--foreground) 4%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in oklch, var(--foreground) 4%, transparent) 1px, transparent 1px);
+  background-size: 80px 80px;
+  mask-image: radial-gradient(ellipse at 50% 30%, black 10%, transparent 70%);
+}
+
+/* Soft white light falling from the top centre of a section. */
+.s1-top-light {
+  background: radial-gradient(
+    50% 60% at 50% 0%,
+    color-mix(in oklch, var(--foreground) 11%, transparent),
+    transparent 75%
+  );
+}
+
+/* Card hover light: --mx / --my set by SpotlightList. */
+.s1-spot-card {
+  position: relative;
+  isolation: isolate;
+}
+.s1-spot-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  opacity: 0;
+  transition: opacity 0.4s;
+  background: radial-gradient(
+    320px circle at var(--mx, 50%) var(--my, 50%),
+    color-mix(in oklch, var(--foreground) 6%, transparent),
+    transparent 70%
+  );
+}
+.s1-spot-card:hover::before {
+  opacity: 1;
+}
+
+/* Giant faded brand text, fading out toward the bottom. */
+.s1-watermark {
+  background: linear-gradient(
+    to bottom,
+    color-mix(in oklch, var(--foreground) 9%, transparent),
+    transparent 85%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.s1-outline-text {
+  -webkit-text-stroke: 1px color-mix(in oklch, var(--foreground) 22%, transparent);
+  color: transparent;
+}
+
+@keyframes s1-twinkle { 50% { opacity: 0.15; } }
+@keyframes s1-marquee { to { transform: translateX(-50%); } }
+
+@media (prefers-reduced-motion: no-preference) {
+  .s1-twinkle { animation: s1-twinkle var(--twinkle, 4s) ease-in-out infinite; }
+  .s1-marquee { animation: s1-marquee 45s linear infinite; }
+  .s1-marquee:hover { animation-play-state: paused; }
+}

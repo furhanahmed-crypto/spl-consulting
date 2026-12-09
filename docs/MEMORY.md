@@ -15,7 +15,26 @@ Long-term decisions and lessons. Update when something important changes.
 | 2026-12-09 | One logo file (`/brand/logo.png`) for both themes | Colour wordmark on transparent bg works on light and dark; the tagline logo has black text, light-only |
 | 2026-12-09 | Site set `robots: noindex` | Client-review samples must not be indexed |
 
+| 2026-12-09 | `legalName` = "SPL Consulting" | Privacy policy on splcg.com names "SPL Consulting (doing business as SPL Consulting)"; footer uses "SPL". No Inc/LLC suffix published, so none invented |
+
+| Date | Decision | Reason |
+|---|---|---|
+| 2026-12-09 | Sample One motion uses GSAP + Lenis (already in deps); no three.js | Keeps dependencies minimal |
+| 2026-12-09 | Global header moved from `layout.tsx` into hub `page.tsx`; Sample One renders its own glass header | Sample routes need a different header |
+| 2026-12-09 | Sample copy comes from splcg.com: PROPEL is 8 phases with steps (`src/constants/propel.ts`); section intros in `sectionCopy.ts` | User request: content derived from the live site. Letter meanings of PROPEL are not published |
+| 2026-12-09 | No photos or site icon images in Sample One: reusable placeholders (`placeholders/`) and lucide line icons; logos and badges stay | Client request: placeholders show intended imagery and parallax until final art |
+| 2026-12-09 | Visual tone is restrained (Aceternity-style reference): hairlines, low-alpha top light, stars, lit horizon arc, watermark text. No orange glows, 3D models or gradient text | Client found glows and the 3D hero childish |
+| 2026-12-09 | Light/shadow effects are white (`--foreground`); orange only for actions, eyebrows and icons | Client: white shine reads premium |
+| 2026-12-09 | Icons stay static (hairline tile + orange line icon; solid orange CTA tile). A wavy liquid fill was tried and rejected | Client feedback |
+| 2026-12-09 | The RPM meter was a creativity reference only. Ending is a "horizon rise" that completes the hero's dawn horizon | Client request; ties opening and closing together |
+| 2026-12-09 | Case studies show no metrics; only splcg.com summaries | No outcomes are published; none invented |
+
 ## Lessons
+
+- Next 16 Cache Components: `new Date()` in a client component breaks prerender. Footer year reads via `useSyncExternalStore` (client snapshot only).
+- SVG filters on a horizontal line vanish (zero-height bbox). Use `filterUnits="userSpaceOnUse"`.
+- Round SVG coordinates computed with trig, or server/client attributes mismatch on hydration.
+- Rotate SVG groups with the `transform` attribute; GSAP `svgOrigin` fought the SSR transform.
 
 - shadcn CLI `base` option is `radix` (not older `nova` flag alone); init failed until corrected.
 - Live site [splcg.com](https://splcg.com/) is WordPress; this repo does not mirror its stack.

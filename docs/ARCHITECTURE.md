@@ -24,6 +24,10 @@ src/
 brand_manifest.ts      # brand source of truth
 public/brand|images/   # logo, mark, OG image, badges, service/industry/client/case-study images
 src/constants/brandContent.ts  # real SPL services, industries, stats, clients
+src/constants/{propel,caseStudies,sectionCopy,routes}.ts  # PROPEL phases, case studies, section copy, routes
+src/components/sample-one/     # Sample One sections (header, hero, trust, services, oracle, propel, industries, case-studies, ending, footer)
+src/hooks/useSectionMotion.ts  # scroll reveal + parallax
+src/lib/motion.ts              # GSAP + ScrollTrigger registration, motion media queries
 docs/                  # product and engineering docs
 ```
 
@@ -34,11 +38,11 @@ Folders such as `hooks/`, `services/`, `constants/`, `types/` are added only whe
 | Route | Status | Role |
 |---|---|---|
 | `/` | Done (hub shell) | Three sample cards |
-| `/samples/one` | Planned | Homepage sample 1 |
+| `/samples/one` | Done | Homepage sample 1 (cinematic, dark-first) |
 | `/samples/two` | Planned | Homepage sample 2 |
 | `/samples/three` | Planned | Homepage sample 3 |
 
-Exact sample paths may change; keep `constants/routes.ts` once routes are stable.
+Routes live in `src/constants/routes.ts`.
 
 ## Data flow
 

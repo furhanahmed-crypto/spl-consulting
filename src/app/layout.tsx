@@ -4,7 +4,6 @@ import { Libre_Baskerville, Young_Serif } from "next/font/google";
 import { BRAND } from "../../brand_manifest";
 import { OrganizationJsonLd } from "@/components/organization-json-ld";
 import { ThemeProvider } from "@/components/theme-provider";
-import { ThemeToggle } from "@/components/theme-toggle";
 
 import "./globals.css";
 
@@ -68,9 +67,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           enableSystem={false}
           disableTransitionOnChange
         >
-          <header className="flex items-center justify-end px-6 py-4">
-            <ThemeToggle />
-          </header>
           {children}
         </ThemeProvider>
       </body>

@@ -20,6 +20,10 @@ Source: `src/app/globals.css` (tweakcn theme). Do not invent parallel colour sys
 
 Radius base: `0.6rem`. Shadows and tracking follow CSS variables in `globals.css`.
 
+## Sample One tone
+
+Restrained and premium: thin hairline borders, a soft white light from the top, faint grid and stars, a white-rimmed horizon arc and giant faded watermark text. All light, glow and shadow effects use white (`--foreground`). Brand orange is reserved for primary actions, eyebrows and icons, and every section shows roughly 10–15% orange through numbering, the first chip, accent bars and divider lines beside text. No coloured glows, 3D toy shapes or gradient text. Images are placeholders (`src/components/sample-one/placeholders/`) until final photography exists.
+
 ## Logo and assets
 
 - `BRAND.logo.light` / `.dark`: same transparent colour wordmark; use on any theme.

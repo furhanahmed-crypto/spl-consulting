@@ -1,15 +1,31 @@
+import Image from "next/image"
+import Link from "next/link"
+import { ArrowUpRight } from "lucide-react"
+
+import { ThemeToggle } from "@/components/theme-toggle"
 import {
   Card,
   CardDescription,
   CardHeader,
   CardTitle,
 } from "@/components/ui/card"
+import { ROUTES } from "@/constants/routes"
 
-const samples = [
+type Sample = {
+  number: string
+  title: string
+  description: string
+  href?: string
+  preview?: string
+}
+
+const samples: readonly Sample[] = [
   {
     number: "01",
     title: "Sample One",
-    description: "First homepage exploration. Coming soon.",
+    description: "Cinematic and dark-first: 3D hero, glass, parallax and an RPM-gauge finale.",
+    href: ROUTES.sampleOne,
+    preview: "/samples/sample-one-preview.png",
   },
   {
     number: "02",
@@ -21,40 +37,69 @@ const samples = [
     title: "Sample Three",
     description: "Third homepage exploration. Coming soon.",
   },
-] as const
+]
+
+function SampleCard({ sample }: { sample: Sample }) {
+  return (
+    <Card className="h-full overflow-hidden pt-0 transition-colors group-hover:bg-accent/40">
+      <div className="relative aspect-[16/10] border-b bg-muted">
+        {sample.preview ? (
+          <Image
+            src={sample.preview}
+            alt={`${sample.title} homepage preview`}
+            fill
+            sizes="(min-width: 1024px) 20rem, (min-width: 640px) 50vw, 100vw"
+            className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+          />
+        ) : (
+          <p className="grid h-full place-items-center text-xs tracking-widest text-muted-foreground uppercase">
+            In progress
+          </p>
+        )}
+      </div>
+      <CardHeader>
+        <p className="flex items-center justify-between text-xs tracking-widest text-muted-foreground uppercase">
+          {sample.number}
+          {sample.href && <ArrowUpRight className="size-4 text-primary" />}
+        </p>
+        <CardTitle className="font-heading text-xl">{sample.title}</CardTitle>
+        <CardDescription>{sample.description}</CardDescription>
+      </CardHeader>
+    </Card>
+  )
+}
 
 export default function Home() {
   return (
-    <main className="mx-auto flex w-full max-w-5xl flex-1 flex-col px-6 pb-16 pt-8">
-      <div className="mb-12 max-w-xl space-y-3">
-        <p className="text-sm text-muted-foreground">SPL Consulting</p>
-        <h1 className="font-heading text-4xl tracking-tight text-foreground sm:text-5xl">
-          Homepage samples
-        </h1>
-        <p className="text-base leading-relaxed text-muted-foreground">
-          Three directions for the landing page. Pick one to explore once routes
-          are ready.
-        </p>
-      </div>
+    <>
+      <header className="flex items-center justify-end px-6 py-4">
+        <ThemeToggle />
+      </header>
+      <main className="mx-auto flex w-full max-w-5xl flex-1 flex-col px-6 pb-16 pt-8">
+        <div className="mb-12 max-w-xl space-y-3">
+          <p className="text-sm text-muted-foreground">SPL Consulting</p>
+          <h1 className="font-heading text-4xl tracking-tight text-foreground sm:text-5xl">
+            Homepage samples
+          </h1>
+          <p className="text-base leading-relaxed text-muted-foreground">
+            Three directions for the landing page. Open a ready sample to explore it.
+          </p>
+        </div>
 
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {samples.map((sample) => (
-          <Card
-            key={sample.number}
-            className="transition-colors hover:bg-accent/40"
-          >
-            <CardHeader>
-              <p className="text-xs tracking-widest text-muted-foreground uppercase">
-                {sample.number}
-              </p>
-              <CardTitle className="font-heading text-xl">
-                {sample.title}
-              </CardTitle>
-              <CardDescription>{sample.description}</CardDescription>
-            </CardHeader>
-          </Card>
-        ))}
-      </div>
-    </main>
+        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {samples.map((sample) => (
+            <li key={sample.number}>
+              {sample.href ? (
+                <Link href={sample.href} className="group block h-full rounded-xl focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none">
+                  <SampleCard sample={sample} />
+                </Link>
+              ) : (
+                <SampleCard sample={sample} />
+              )}
+            </li>
+          ))}
+        </ul>
+      </main>
+    </>
   )
 }

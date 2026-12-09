@@ -1,7 +1,4 @@
-/**
- * Real SPL homepage content, sourced from splcg.com (Dec 2026).
- * Shared by all three samples. Brand identity stays in brand_manifest.ts.
- */
+/** Real SPL content from splcg.com (Dec 2026), shared by all samples. Brand identity: brand_manifest.ts. */
 
 export const SERVICES = [
   {
@@ -47,10 +44,26 @@ export const SERVICES = [
 ] as const
 
 export const ORACLE_SOLUTIONS = [
-  { title: "Oracle Project Portfolio Management (PPM)", icon: "/images/oracle/ppm-icon.png" },
-  { title: "Oracle Enterprise Performance Management (EPM)", icon: "/images/oracle/epm.png" },
-  { title: "Oracle Configure, Price & Quote (CPQ)", icon: "/images/oracle/cpq-icon.png" },
-  { title: "Oracle Subscription Management", icon: "/images/oracle/subscription.png" },
+  {
+    title: "Oracle Project Portfolio Management (PPM)",
+    summary: "Planning, finance, resources and reporting for project execution.",
+    icon: "/images/oracle/ppm-icon.png",
+  },
+  {
+    title: "Oracle Enterprise Performance Management (EPM)",
+    summary: "Planning, budgeting, forecasting, reporting and financial close.",
+    icon: "/images/oracle/epm.png",
+  },
+  {
+    title: "Oracle Configure, Price & Quote (CPQ)",
+    summary: "Guided selling, configuration, quoting and approval workflows.",
+    icon: "/images/oracle/cpq-icon.png",
+  },
+  {
+    title: "Oracle Subscription Management",
+    summary: "Subscriptions, renewals and upgrades, integrated with CRM and back office.",
+    icon: "/images/oracle/subscription.png",
+  },
 ] as const
 
 export const INDUSTRIES = [
@@ -82,26 +95,16 @@ export const CLIENTS = [
   { name: "USG", logo: "/images/clients/usg.png" },
 ] as const
 
-export const CASE_STUDIES = [
-  {
-    title: "Oracle SCM Implementation for a Leading American Dairy Company",
-    image: "/images/case-studies/oracle-scm-dairy.png",
-  },
-  {
-    title: "Revolutionizing sales order management for a global energy and semi-conductor giant",
-    image: "/images/case-studies/sales-order-management.webp",
-  },
-  {
-    title: "Streamlining Operations for a health and wellness giant",
-    image: "/images/case-studies/streamlining-operations.webp",
-  },
-  {
-    title: "Successful Oracle Cloud ERP Integration for an automotive aftermarket parts provider",
-    image: "/images/case-studies/cloud-erp-integration.webp",
-  },
-] as const
-
 export const TRUST_BADGES = [
   { name: "ISO certified", image: "/brand/iso-badge.png" },
   { name: "Texas minority-owned business seal", image: "/brand/texas-minority-seal.png" },
+] as const
+
+export const NAV_LINKS = [
+  { label: "Services", href: "#services" },
+  { label: "Oracle", href: "#oracle" },
+  { label: "PROPEL", href: "#propel" },
+  { label: "Industries", href: "#industries" },
+  { label: "Case studies", href: "#case-studies" },
+  { label: "Contact", href: "#contact" },
 ] as const
